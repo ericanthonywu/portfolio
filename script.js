@@ -1764,7 +1764,7 @@
                 if (result.success) {
                     btnLoading.style.display = 'none';
                     btnSuccess.style.display = 'inline-flex';
-                    formStatus.textContent = 'Message sent! I\'ll get back to you soon.';
+                    formStatus.textContent = 'Message sent. I will reply soon.';
                     formStatus.className = 'form__status form__status--success';
                     form.reset();
                     packetBurst(submitBtn);
@@ -1787,7 +1787,7 @@
 
                 btnLoading.style.display = 'none';
                 btnSuccess.style.display = 'inline-flex';
-                formStatus.textContent = 'API failed. Opening your email client instead...';
+                formStatus.textContent = 'Could not send the form. Opening your email app.';
                 formStatus.className = 'form__status form__status--success';
 
                 setTimeout(() => {
