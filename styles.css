@@ -14,8 +14,8 @@
     --bg-glass: rgba(255, 255, 255, 0.06);
 
     --text-primary: #f0f0f5;
-    --text-secondary: #8888a0;
-    --text-tertiary: #5a5a72;
+    --text-secondary: #9898b0;
+    --text-tertiary: #8c8ca6;
 
     --accent-primary: #6c5ce7;
     --accent-secondary: #a29bfe;
@@ -27,8 +27,8 @@
     --accent-glow-medium: rgba(108, 92, 231, 0.25);
     --accent-glow-strong: rgba(108, 92, 231, 0.45);
 
-    /* Glass depth tokens (UI/UX Pro Max: Modern Dark Cinema spec) */
-    --glass-blur: 16px;
+    /* Glass depth tokens (dose-capped to navbar & drawer per R-10) */
+    --glass-blur: 0px;
     --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07);
     --glass-shadow: 0 4px 24px rgba(0, 0, 0, 0.28);
     --glass-shadow-hover: 0 8px 40px rgba(0, 0, 0, 0.38), 0 0 0 1px rgba(108, 92, 231, 0.18);
@@ -128,9 +128,10 @@ a {
     border-radius: 4px;
 }
 
-/* Form inputs have their own focus box-shadow — don't double-ring */
+/* Form inputs have their own focus box-shadow — keep visible focus ring for keyboard users */
 .form__input:focus-visible {
-    outline: none;
+    outline: 2px solid var(--accent-secondary);
+    outline-offset: 2px;
 }
 
 ul, ol {
@@ -570,7 +571,7 @@ html.js .animate-in.visible {
     height: 8px;
     background: var(--success);
     border-radius: 50%;
-    animation: pulse-glow 2s ease-in-out infinite;
+    animation: pulse-glow 2s ease-in-out 2;
 }
 
 .hero__title {
@@ -1541,7 +1542,7 @@ html.js .animate-in.visible {
     height: 8px;
     background: var(--success);
     border-radius: 50%;
-    animation: pulse-glow 2s ease-in-out infinite;
+    animation: pulse-glow 2s ease-in-out 2;
 }
 
 /* Contact Form */
@@ -1589,7 +1590,7 @@ html.js .animate-in.visible {
 .form__input:focus {
     border-color: var(--accent-primary);
     background: rgba(108, 92, 231, 0.04);
-    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.25);
 }
 
 .form__input:user-valid:not(:placeholder-shown) {
@@ -2376,6 +2377,18 @@ html.js .hero__orb {
 
     .nav__toggle {
         display: flex;
+        min-width: 44px;
+        min-height: 44px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .portfolio__card-link,
+    .experience__company-link,
+    .footer__left a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
     }
 
     /* Hero Mobile */
@@ -2831,5 +2844,22 @@ html.js .hero__orb {
     *::before,
     *::after {
         transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav__logo,
+    .nav__link,
+    .portfolio__card-link,
+    .experience__company-link,
+    .footer__left a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .nav__toggle {
+        min-width: 44px;
+        min-height: 44px;
     }
 }
