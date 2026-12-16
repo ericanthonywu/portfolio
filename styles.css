@@ -30,10 +30,6 @@
   --border-strong: #334155;
   --border-control: #7588a3;
 
-  --diag-canvas: #0d1526;
-  --diag-node-bg: #172033;
-  --diag-data-bg: #172554;
-  --diag-ok-bg: #062c22;
 
   --shadow-elevated: 0 8px 24px -4px rgba(2, 6, 23, 0.55);
 }
@@ -67,10 +63,6 @@
   --border-strong: #94a3b8;
   --border-control: #64748b;
 
-  --diag-canvas: #f1f5f9;
-  --diag-node-bg: #ffffff;
-  --diag-data-bg: #eff6ff;
-  --diag-ok-bg: #ecfdf5;
 
   --shadow-elevated: 0 10px 28px -6px rgba(15, 23, 42, 0.08);
 }
@@ -141,8 +133,7 @@ button,
 summary,
 select,
 label[for],
-[role="button"],
-[role="tab"] {
+[role="button"] {
   cursor: pointer;
 }
 
@@ -251,6 +242,7 @@ img, svg {
   align-items: center;
   gap: 12px;
   min-height: 44px;
+  min-width: 44px;
   flex-shrink: 0;
 }
 
@@ -677,154 +669,7 @@ img, svg {
   line-height: 1.5;
 }
 
-/* Composition 2: Interactive Architecture Blueprint Tabs + SVG Viewer */
-.arch-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 20px;
-}
-
-.arch-tab {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 46px;
-  padding: 10px 16px;
-  background: var(--bg-surface);
-  color: var(--ink-secondary);
-  border: 1px solid var(--border-control);
-  border-radius: var(--radius-md);
-  font-family: var(--font-sans);
-  font-size: 14px;
-  font-weight: 600;
-  text-align: left;
-  transition: background-color var(--ease-out), border-color var(--ease-out), color var(--ease-out);
-}
-
-.arch-tab:hover {
-  color: var(--ink-primary);
-  border-color: var(--accent-text);
-}
-
-.arch-tab[aria-selected="true"] {
-  background: var(--accent-solid);
-  color: #ffffff;
-  border-color: var(--accent-solid);
-}
-
-.arch-tab__num {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  opacity: 0.9;
-}
-
-.arch-panel {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-strong);
-  border-top: 3px solid #2563eb;
-  border-radius: var(--radius-lg);
-  padding: 28px;
-}
-
-.arch-panel[hidden] {
-  display: none;
-}
-
-.arch-panel__top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-
-.arch-panel__title {
-  font-size: clamp(20px, 2.4vw, 24px);
-  margin-bottom: 4px;
-}
-
-.arch-panel__context {
-  font-family: var(--font-mono);
-  font-size: 12.5px;
-  color: var(--ink-muted);
-}
-
-.arch-panel__link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 8px 14px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-control);
-  font-size: 13.5px;
-  font-weight: 600;
-  color: var(--accent-text);
-  background: var(--bg-page);
-}
-
-.arch-panel__link:hover {
-  border-color: var(--accent-text);
-  background: var(--accent-tint);
-  color: var(--accent-on-tint);
-}
-
-.arch-diagram-frame {
-  background: var(--diag-canvas);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 16px;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  margin-bottom: 24px;
-}
-
-.arch-svg {
-  display: block;
-  width: 100%;
-  min-width: 680px;
-  height: auto;
-}
-
-.arch-scroll-hint {
-  display: none;
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  color: var(--ink-muted);
-  margin-top: -14px;
-  margin-bottom: 18px;
-}
-
-.arch-notes {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.arch-note {
-  padding: 16px;
-  background: var(--bg-page);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-}
-
-.arch-note__label {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  font-weight: 600;
-  color: var(--accent-text);
-  margin-bottom: 6px;
-}
-
-.arch-note p {
-  font-size: 14px;
-  line-height: 1.58;
-}
-
-/* Composition 3: Two-Column Sticky Career Ledger */
+/* Composition 2: Two-Column Sticky Career Ledger */
 .career-layout {
   display: grid;
   grid-template-columns: 310px minmax(0, 1fr);
@@ -994,7 +839,7 @@ img, svg {
   border-radius: var(--radius-sm);
 }
 
-/* Composition 4: Horizontal Technical Specification Matrix (No Cards) */
+/* Composition 3: Horizontal Technical Specification Matrix (No Cards) */
 .spec-matrix {
   border-top: 1px solid var(--border-strong);
 }
@@ -1046,7 +891,7 @@ img, svg {
   font-weight: 600;
 }
 
-/* Composition 5: Filterable 13-Project Index + Search + Empty State */
+/* Composition 4: Filterable 13-Project Index + Search + Empty State */
 .project-toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -1231,7 +1076,7 @@ img, svg {
   margin-bottom: 16px;
 }
 
-/* Composition 6: Compact Academic Strip + Split Contact */
+/* Composition 5: Compact Academic Strip + Split Contact */
 .edu-strip {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1554,18 +1399,6 @@ img, svg {
     padding: 44px 0 56px;
   }
 
-  .arch-panel {
-    padding: 20px;
-  }
-
-  .arch-scroll-hint {
-    display: block;
-  }
-
-  .arch-notes {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
-  }
 
   .spec-row {
     grid-template-columns: minmax(0, 1fr);
@@ -1649,13 +1482,6 @@ img, svg {
     width: 100%;
   }
 
-  .arch-tabs {
-    flex-direction: column;
-  }
-
-  .arch-tab {
-    width: 100%;
-  }
 
   .role-entry {
     padding: 18px;

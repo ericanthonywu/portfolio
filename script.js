@@ -85,49 +85,6 @@
     });
   }
 
-  function initArchitectureTabs() {
-    const tablist = document.querySelector('[role="tablist"]');
-    if (!tablist) return;
-
-    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
-    const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
-
-    function activateTab(nextTab, moveFocus) {
-      tabs.forEach((tab, idx) => {
-        const selected = tab === nextTab;
-        tab.setAttribute('aria-selected', selected ? 'true' : 'false');
-        tab.setAttribute('tabindex', selected ? '0' : '-1');
-        if (panels[idx]) {
-          panels[idx].hidden = !selected;
-        }
-      });
-      if (moveFocus) nextTab.focus();
-    }
-
-    tabs.forEach((tab, index) => {
-      tab.addEventListener('click', () => activateTab(tab, false));
-      tab.addEventListener('keydown', (e) => {
-        let targetIdx = null;
-        if (e.key === 'ArrowRight') targetIdx = (index + 1) % tabs.length;
-        if (e.key === 'ArrowLeft') targetIdx = (index - 1 + tabs.length) % tabs.length;
-        if (e.key === 'Home') targetIdx = 0;
-        if (e.key === 'End') targetIdx = tabs.length - 1;
-        if (targetIdx !== null) {
-          e.preventDefault();
-          activateTab(tabs[targetIdx], true);
-        }
-      });
-    });
-
-    // Allow project index deep-links to open a specific architecture blueprint tab
-    document.querySelectorAll('[data-open-tab]').forEach((trigger) => {
-      trigger.addEventListener('click', () => {
-        const targetId = trigger.getAttribute('data-open-tab');
-        const matchingTab = document.getElementById(targetId);
-        if (matchingTab) activateTab(matchingTab, false);
-      });
-    });
-  }
 
   function initProjectFilter() {
     const buttons = Array.from(document.querySelectorAll('.filter-btn'));
@@ -350,7 +307,6 @@ ${data.message}`);
   document.addEventListener('DOMContentLoaded', () => {
     initThemeToggle();
     initMobileDrawer();
-    initArchitectureTabs();
     initProjectFilter();
     initCopyEmail();
     initScrollSpy();

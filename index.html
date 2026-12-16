@@ -19,7 +19,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ericanthonywu.github.io/portfolio/">
   <meta property="og:title" content="Eric Anthony | Senior Backend &amp; AI Systems Engineer">
-  <meta property="og:description" content="System architecture blueprints, distributed backend engineering track record (GoPay, Noice, 1Engage, Ajaib, Halodoc), and shipped AI workflows.">
+  <meta property="og:description" content="Distributed backend engineering track record across GoPay, Noice, 1Engage, Ajaib, and Halodoc, plus 13 shipped backend and AI systems.">
   <meta property="og:image" content="https://ericanthonywu.github.io/portfolio/icons/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -30,7 +30,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://ericanthonywu.github.io/portfolio/">
   <meta name="twitter:title" content="Eric Anthony | Senior Backend &amp; AI Systems Engineer">
-  <meta name="twitter:description" content="System architecture blueprints, distributed backend engineering track record, and shipped AI workflows in Go, Node.js, Python, and Java.">
+  <meta name="twitter:description" content="Distributed backend engineering track record, production technical stack, and shipped AI workflows in Go, Node.js, Python, and Java.">
   <meta name="twitter:image" content="https://ericanthonywu.github.io/portfolio/icons/og-image.png">
 
   <link rel="manifest" href="./manifest.json">
@@ -70,7 +70,6 @@
 
       <nav class="nav" aria-label="Primary navigation">
         <ul class="nav__list">
-          <li><a href="#architecture" class="nav__link">Architecture</a></li>
           <li><a href="#experience" class="nav__link">Experience</a></li>
           <li><a href="#stack" class="nav__link">Tech Stack</a></li>
           <li><a href="#projects" class="nav__link">Projects</a></li>
@@ -103,7 +102,6 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
       <ul class="mobile-drawer__list">
-        <li><a href="#architecture" class="mobile-drawer__link">Architecture Blueprints</a></li>
         <li><a href="#experience" class="mobile-drawer__link">Career Timeline</a></li>
         <li><a href="#stack" class="mobile-drawer__link">Technical Stack</a></li>
         <li><a href="#projects" class="mobile-drawer__link">Shipped Projects (13)</a></li>
@@ -138,8 +136,8 @@
           </div>
 
           <div class="hero__actions">
-            <a href="#architecture" class="btn btn--primary">Inspect System Architectures</a>
-            <a href="#experience" class="btn btn--secondary">Read Career Timeline</a>
+            <a href="#experience" class="btn btn--primary">Read Career Timeline</a>
+            <a href="#projects" class="btn btn--secondary">Browse Shipped Systems</a>
           </div>
         </div>
 
@@ -182,269 +180,11 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="architecture" aria-labelledby="arch-heading">
+
+    <section class="section section--alt" id="experience" aria-labelledby="exp-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">01 / System Architecture</span>
-          <h2 class="section-title" id="arch-heading">Production Architecture Blueprints</h2>
-          <p class="section-lead">
-            Service boundaries, message queues, and external integrations from three commercial systems I built and maintained in production.
-          </p>
-        </div>
-
-        <div class="arch-tabs" role="tablist" aria-label="System architecture blueprints">
-          <button type="button" class="arch-tab" role="tab" id="tab-gopay" aria-selected="true" aria-controls="panel-gopay" tabindex="0">
-            <span class="arch-tab__num">01</span>
-            <span>GoPay Digital Insurance &amp; SDUI</span>
-          </button>
-          <button type="button" class="arch-tab" role="tab" id="tab-1engage" aria-selected="false" aria-controls="panel-1engage" tabindex="-1">
-            <span class="arch-tab__num">02</span>
-            <span>1Engage Broadcast &amp; WebRTC</span>
-          </button>
-          <button type="button" class="arch-tab" role="tab" id="tab-luxeweek" aria-selected="false" aria-controls="panel-luxeweek" tabindex="-1">
-            <span class="arch-tab__num">03</span>
-            <span>The Luxe Week Checkout &amp; AI Pipeline</span>
-          </button>
-        </div>
-
-        <div class="arch-panel" role="tabpanel" id="panel-gopay" aria-labelledby="tab-gopay">
-          <div class="arch-panel__top">
-            <div>
-              <h3 class="arch-panel__title">GoPay Digital Insurance Issuance &amp; Auto-Debit Platform</h3>
-              <p class="arch-panel__context">GoTo Financial (GoPay) · Go Microservices · SDUI · Insurer Integrations</p>
-            </div>
-          </div>
-
-          <div class="arch-diagram-frame" tabindex="0" role="region" aria-label="GoPay Digital Insurance service topology diagram">
-            <svg class="arch-svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="svg-gopay-title">
-              <title id="svg-gopay-title">GoPay Insurance architecture connecting mobile SDUI client to Go aggregator and billing services, customer segmentation, reconciliation worker, and external insurer APIs.</title>
-              <defs>
-                <marker id="arrow-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--border-control)"></path>
-                </marker>
-              </defs>
-
-              <path d="M 204 126 L 228 126 L 228 82 L 250 82" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
-              <path d="M 204 154 L 228 154 L 228 198 L 250 198" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
-              <line x1="456" y1="82" x2="498" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></line>
-              <line x1="456" y1="198" x2="498" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></line>
-              <path d="M 684 82 L 704 82 L 704 126 L 722 126" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
-              <path d="M 684 198 L 704 198 L 704 154 L 722 154" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
-
-              <rect x="20" y="98" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
-              <text x="34" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">GoPay Mobile App</text>
-              <text x="34" y="146" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">SDUI Client Views</text>
-              <text x="34" y="164" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Acquisition &amp; Claims</text>
-
-              <rect x="252" y="40" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
-              <text x="266" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">SDUI Homepage API</text>
-              <text x="266" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Go · Eligibility Engine</text>
-              <text x="266" y="106" fill="var(--accent-text)" font-family="var(--font-mono)" font-size="10.5">~30% lower API latency</text>
-
-              <rect x="252" y="156" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
-              <text x="266" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Policy &amp; Billing Core</text>
-              <text x="266" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Go · Auto-Debit Rules</text>
-              <text x="266" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Standardized lifecycle</text>
-
-              <rect x="500" y="40" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
-              <text x="514" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Segmentation Platform</text>
-              <text x="514" y="88" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Personalized Offers</text>
-              <text x="514" y="106" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">+15 to 20% conversion</text>
-
-              <rect x="500" y="156" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
-              <text x="514" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Reconciliation &amp; Alerts</text>
-              <text x="514" y="204" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Payment Consistency</text>
-              <text x="514" y="222" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Automated monitoring</text>
-
-              <rect x="724" y="98" width="136" height="84" rx="8" fill="var(--diag-ok-bg)" stroke="var(--status-text)" stroke-width="1.7"></rect>
-              <text x="738" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Insurer APIs</text>
-              <text x="738" y="146" fill="var(--status-text)" font-family="var(--font-mono)" font-size="11">OONA &amp; Partners</text>
-              <text x="738" y="164" fill="var(--status-text)" font-family="var(--font-mono)" font-size="10.5">Policy Issuance</text>
-            </svg>
-          </div>
-          <p class="arch-scroll-hint">Swipe horizontally to inspect the full diagram.</p>
-
-          <div class="arch-notes">
-            <div class="arch-note">
-              <span class="arch-note__label">Problem &amp; Constraint</span>
-              <p>Multiple digital insurance products shared one high-traffic mobile entry point while relying on external insurer APIs and recurring subscription billing.</p>
-            </div>
-            <div class="arch-note">
-              <span class="arch-note__label">Architectural Decision</span>
-              <p>Streamlined SDUI homepage payload assembly, connected customer segmentation to eligibility checks, and standardized recurring subscription rules via RFCs and ADRs.</p>
-            </div>
-            <div class="arch-note">
-              <span class="arch-note__label">Measured Outcome</span>
-              <p>Cut homepage API latency by ~30%, raised offer conversion by ~15 to 20%, and reduced engineer onboarding time by ~25%. Every launch shipped with zero critical incidents.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="arch-panel" role="tabpanel" id="panel-1engage" aria-labelledby="tab-1engage" hidden>
-          <div class="arch-panel__top">
-            <div>
-              <h3 class="arch-panel__title">1Engage Omnichannel Broadcast &amp; Browser Contact Center</h3>
-              <p class="arch-panel__context">Sinarmas Group · Go, NestJS, Next.js · WebRTC, Socket.IO &amp; Meta APIs</p>
-            </div>
-            <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer" class="arch-panel__link">
-              <span>Visit 1engage.ai</span>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-
-          <div class="arch-diagram-frame" tabindex="0" role="region" aria-label="1Engage omnichannel broadcast and WebRTC call center diagram">
-            <svg class="arch-svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="svg-1engage-title">
-              <title id="svg-1engage-title">1Engage architecture connecting Next.js operator console and browser softphone to Go and NestJS APIs, WebRTC Socket.IO call router, broadcast queue workers, and Meta Cloud APIs.</title>
-              <defs>
-                <marker id="arrow-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--border-control)"></path>
-                </marker>
-              </defs>
-
-              <line x1="204" y1="82" x2="250" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
-              <line x1="204" y1="198" x2="250" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
-              <line x1="456" y1="82" x2="498" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
-              <line x1="456" y1="198" x2="498" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
-              <path d="M 684 82 L 704 82 L 704 126 L 722 126" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></path>
-              <path d="M 684 198 L 704 198 L 704 154 L 722 154" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></path>
-
-              <rect x="20" y="40" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
-              <text x="34" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Next.js Web Console</text>
-              <text x="34" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Campaigns &amp; Chatbots</text>
-              <text x="34" y="106" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Multi-tenant SaaS UI</text>
-
-              <rect x="20" y="156" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
-              <text x="34" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Browser Softphone</text>
-              <text x="34" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Live Agent Audio Queue</text>
-              <text x="34" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">No physical PBX phones</text>
-
-              <rect x="252" y="40" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
-              <text x="266" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Core SaaS &amp; CDP APIs</text>
-              <text x="266" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Go &amp; NestJS (TypeScript)</text>
-              <text x="266" y="106" fill="var(--accent-text)" font-family="var(--font-mono)" font-size="10.5">Shared telemetry base</text>
-
-              <rect x="252" y="156" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
-              <text x="266" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Signaling &amp; Call Router</text>
-              <text x="266" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">WebRTC &amp; Socket.IO</text>
-              <text x="266" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Agent presence &amp; routing</text>
-
-              <rect x="500" y="40" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
-              <text x="514" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Broadcast Queue</text>
-              <text x="514" y="88" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Concurrency Control</text>
-              <text x="514" y="106" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Retry &amp; failure recovery</text>
-
-              <rect x="500" y="156" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
-              <text x="514" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Voice &amp; Session State</text>
-              <text x="514" y="204" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Queue &amp; Call Ledger</text>
-              <text x="514" y="222" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Live distribution</text>
-
-              <rect x="724" y="98" width="136" height="84" rx="8" fill="var(--diag-ok-bg)" stroke="var(--status-text)" stroke-width="1.7"></rect>
-              <text x="738" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Meta Cloud API</text>
-              <text x="738" y="146" fill="var(--status-text)" font-family="var(--font-mono)" font-size="11">WhatsApp &amp; Voice</text>
-              <text x="738" y="164" fill="var(--status-text)" font-family="var(--font-mono)" font-size="10.5">Templates &amp; Calls</text>
-            </svg>
-          </div>
-          <p class="arch-scroll-hint">Swipe horizontally to inspect the full diagram.</p>
-
-          <div class="arch-notes">
-            <div class="arch-note">
-              <span class="arch-note__label">Problem &amp; Constraint</span>
-              <p>Enterprise teams needed high-volume verified WhatsApp broadcasting and inbound customer voice support in one browser workspace without PBX desk hardware.</p>
-            </div>
-            <div class="arch-note">
-              <span class="arch-note__label">Architectural Decision</span>
-              <p>Built the Next.js web app from scratch and queued campaign bursts behind Go and Node.js workers. Live agent audio routed directly through WebRTC and Socket.IO.</p>
-            </div>
-            <div class="arch-note">
-              <span class="arch-note__label">Measured Outcome</span>
-              <p>Launched multi-tenant messaging and voice operations for enterprise and telco clients while cutting new microservice setup time by ~30% with a shared boilerplate.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="arch-panel" role="tabpanel" id="panel-luxeweek" aria-labelledby="tab-luxeweek" hidden>
-          <div class="arch-panel__top">
-            <div>
-              <h3 class="arch-panel__title">The Luxe Week Multi-Currency Booking &amp; 24/7 AI Lead Pipeline</h3>
-              <p class="arch-panel__context">Global Travel Platform · Next.js, Node.js, Python · Stripe &amp; CloseCRM</p>
-            </div>
-            <a href="https://www.theluxeweek.com" target="_blank" rel="noopener noreferrer" class="arch-panel__link">
-              <span>Visit theluxeweek.com</span>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </a>
-          </div>
-
-          <div class="arch-diagram-frame" tabindex="0" role="region" aria-label="The Luxe Week checkout and AI lead qualification diagram">
-            <svg class="arch-svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="svg-luxe-title">
-              <title id="svg-luxe-title">The Luxe Week architecture connecting Next.js storefront to Node.js multi-currency booking API, Python 24/7 AI assistant, Stripe payments, PostgreSQL on AWS, and CloseCRM.</title>
-              <defs>
-                <marker id="arrow-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--border-control)"></path>
-                </marker>
-              </defs>
-
-              <path d="M 204 126 L 228 126 L 228 82 L 250 82" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
-              <path d="M 204 154 L 228 154 L 228 198 L 250 198" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
-              <line x1="456" y1="82" x2="498" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></line>
-              <line x1="456" y1="198" x2="498" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></line>
-              <path d="M 684 82 L 704 82 L 704 126 L 722 126" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
-              <path d="M 684 198 L 704 198 L 704 154 L 722 154" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
-
-              <rect x="20" y="98" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
-              <text x="34" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Next.js Storefront</text>
-              <text x="34" y="146" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Mobile &amp; Web Booking</text>
-              <text x="34" y="164" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Replaced legacy Strapi</text>
-
-              <rect x="252" y="40" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
-              <text x="266" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Booking &amp; Billing API</text>
-              <text x="266" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Node.js · Installments</text>
-              <text x="266" y="106" fill="var(--accent-text)" font-family="var(--font-mono)" font-size="10.5">USD, EUR, GBP checkouts</text>
-
-              <rect x="252" y="156" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
-              <text x="266" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">24/7 AI Lead Assistant</text>
-              <text x="266" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Python AI Service</text>
-              <text x="266" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Answers &amp; qualifies buyers</text>
-
-              <rect x="500" y="40" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
-              <text x="514" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Stripe Payment Rail</text>
-              <text x="514" y="88" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Apple Pay &amp; Google Pay</text>
-              <text x="514" y="106" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Multi-currency webhooks</text>
-
-              <rect x="500" y="156" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
-              <text x="514" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">PostgreSQL on AWS</text>
-              <text x="514" y="204" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Bookings &amp; Chat Context</text>
-              <text x="514" y="222" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Inventory &amp; schedules</text>
-
-              <rect x="724" y="98" width="136" height="84" rx="8" fill="var(--diag-ok-bg)" stroke="var(--status-text)" stroke-width="1.7"></rect>
-              <text x="738" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">CloseCRM Sync</text>
-              <text x="738" y="146" fill="var(--status-text)" font-family="var(--font-mono)" font-size="11">Qualified Leads</text>
-              <text x="738" y="164" fill="var(--status-text)" font-family="var(--font-mono)" font-size="10.5">Sales pipeline</text>
-            </svg>
-          </div>
-          <p class="arch-scroll-hint">Swipe horizontally to inspect the full diagram.</p>
-
-          <div class="arch-notes">
-            <div class="arch-note">
-              <span class="arch-note__label">Problem &amp; Constraint</span>
-              <p>A legacy Strapi setup slowed down mobile bookings, lacked multi-currency installment checkouts, and missed overnight buyer inquiries across international timezones.</p>
-            </div>
-            <div class="arch-note">
-              <span class="arch-note__label">Architectural Decision</span>
-              <p>Migrated to Next.js, Node.js, and PostgreSQL on AWS with Stripe USD, EUR, and GBP installments and mobile wallets. Built a 24/7 Python AI assistant synced to CloseCRM.</p>
-            </div>
-            <div class="arch-note">
-              <span class="arch-note__label">Measured Outcome</span>
-              <p>International travelers complete installment bookings directly on mobile while overnight inquiries are answered, qualified, and pushed into CloseCRM automatically.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="experience" aria-labelledby="exp-heading">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-index">02 / Experience</span>
+          <span class="section-index">01 / Experience</span>
           <h2 class="section-title" id="exp-heading">Production Career Timeline</h2>
           <p class="section-lead">
             Seven-plus years shipping backend architecture, fintech and health-tech platforms, and B2B SaaS products from scratch and inside large engineering organizations.
@@ -641,10 +381,10 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="stack" aria-labelledby="stack-heading">
+    <section class="section" id="stack" aria-labelledby="stack-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">03 / Technical Stack</span>
+          <span class="section-index">02 / Technical Stack</span>
           <h2 class="section-title" id="stack-heading">Languages, Infrastructure &amp; AI Tooling</h2>
           <p class="section-lead">
             Production technologies used across high-concurrency backends, payment checkouts, real-time communication, and automated AI assistants.
@@ -736,10 +476,10 @@
       </div>
     </section>
 
-    <section class="section" id="projects" aria-labelledby="projects-heading">
+    <section class="section section--alt" id="projects" aria-labelledby="projects-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">04 / Shipped Systems</span>
+          <span class="section-index">03 / Shipped Systems</span>
           <h2 class="section-title" id="projects-heading">Engineering Project Index</h2>
           <p class="section-lead">
             Filter all 13 commercial platforms, internal enterprise systems, and published research builds by category or technology.
@@ -783,7 +523,6 @@
                 <span class="tech-tag">CloseCRM</span>
               </div>
               <div class="project-item__links">
-                <a href="#architecture" class="project-link" data-open-tab="tab-luxeweek">Inspect Blueprint</a>
                 <a href="https://www.theluxeweek.com" target="_blank" rel="noopener noreferrer" class="project-link">
                   <span>Visit theluxeweek.com</span>
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
@@ -800,7 +539,7 @@
               </div>
               <h3 class="project-item__title">GoPay Digital Insurance Platform</h3>
               <p class="project-item__desc">
-                Core Go microservices for GoPay digital insurance products. Covers SDUI homepage optimization, customer segmentation, eligibility checks, recurring subscriptions, and OONA insurer integrations.
+                Core Go microservices for GoPay digital insurance products. Covers SDUI homepage optimization, customer segmentation, eligibility checks, recurring subscriptions, and external insurer integrations.
               </p>
             </div>
             <div class="project-item__footer">
@@ -809,9 +548,6 @@
                 <span class="tech-tag">Microservices</span>
                 <span class="tech-tag">SDUI</span>
                 <span class="tech-tag">System Design</span>
-              </div>
-              <div class="project-item__links">
-                <a href="#architecture" class="project-link" data-open-tab="tab-gopay">Inspect Blueprint</a>
               </div>
             </div>
           </article>
@@ -836,7 +572,6 @@
                 <span class="tech-tag">Meta APIs</span>
               </div>
               <div class="project-item__links">
-                <a href="#architecture" class="project-link" data-open-tab="tab-1engage">Inspect Blueprint</a>
                 <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer" class="project-link">
                   <span>Visit 1engage.ai</span>
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
@@ -1098,10 +833,10 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="education" aria-labelledby="edu-heading">
+    <section class="section" id="education" aria-labelledby="edu-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">05 / Education</span>
+          <span class="section-index">04 / Education</span>
           <h2 class="section-title" id="edu-heading">Academic Background</h2>
         </div>
 
@@ -1131,10 +866,10 @@
       </div>
     </section>
 
-    <section class="section" id="contact" aria-labelledby="contact-heading">
+    <section class="section section--alt" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="section-head">
-          <span class="section-index">06 / Contact</span>
+          <span class="section-index">05 / Contact</span>
           <h2 class="section-title" id="contact-heading">Direct Engineering Contact</h2>
           <p class="section-lead">
             Reach out regarding senior backend or AI systems roles, international relocation opportunities, or system architecture discussions.
@@ -1318,14 +1053,14 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Architecture",
-            "item": "https://ericanthonywu.github.io/portfolio/#architecture"
+            "name": "Experience",
+            "item": "https://ericanthonywu.github.io/portfolio/#experience"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Experience",
-            "item": "https://ericanthonywu.github.io/portfolio/#experience"
+            "name": "Technical Stack",
+            "item": "https://ericanthonywu.github.io/portfolio/#stack"
           },
           {
             "@type": "ListItem",

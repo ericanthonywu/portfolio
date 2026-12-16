@@ -1,7 +1,7 @@
 # Design Direction: Eric Anthony Engineering Portfolio
 
 ## Design Read
-Reading this as: senior backend and AI systems engineering portfolio for CTOs, hiring managers, and technical recruiters, in an editorial systems-blueprint language aligned with ericanthonywu.github.io, dial ENERGY 2 / RHYTHM 3 / MOTION 1.
+Reading this as: senior backend and AI systems engineering portfolio for CTOs, hiring managers, and technical recruiters, in an editorial specification-ledger language aligned with ericanthonywu.github.io, dial ENERGY 2 / RHYTHM 3 / MOTION 1.
 
 ## Dials
 - Dial: ENERGY 2 / RHYTHM 3 / MOTION 1
@@ -10,7 +10,7 @@ Reading this as: senior backend and AI systems engineering portfolio for CTOs, h
 ## Brand Alignment & Theme Strategy (R-21, R-34)
 - Dual first-class themes (Light and Dark) controlled by an instant header toggle with `localStorage` persistence and `prefers-color-scheme` fallback.
 - Light theme matches `ericanthonywu.github.io` directly (`#f8fafc` slate page, `#ffffff` surface, `#0f172a` ink, `#1d4ed8` royal cobalt accent) so visitors moving between both sites experience one coherent brand.
-- Dark theme uses deep architectural slate (`#0b1120` page, `#111827` surface, `#172033` elevated blueprint panel, `#f1f5f9` ink, `#60a5fa` cobalt text accent, `#1d4ed8` solid CTA fill) for engineers reviewing technical diagrams at night.
+- Dark theme uses deep architectural slate (`#0b1120` page, `#111827` surface, `#172033` elevated subtle band, `#f1f5f9` ink, `#60a5fa` cobalt text accent, `#1d4ed8` solid CTA fill) for engineers reviewing technical records at night.
 
 ## Verified Color Tokens (R-25, R-29)
 
@@ -46,12 +46,12 @@ Reading this as: senior backend and AI systems engineering portfolio for CTOs, h
 
 ## Typography (R-06)
 - Primary UI & Prose: `Plus Jakarta Sans` (400, 500, 600, 700, 800) to match `ericanthonywu.github.io` and reflect Jakarta engineering roots with crisp geometric legibility.
-- Technical Monospace: `JetBrains Mono` (500, 600) strictly for Title Case section indices (`01 / System Architecture`), system diagram node labels, latency metrics, date ranges, and stack identifiers without wide-tracking ALL-CAPS shouting.
+- Technical Monospace: `JetBrains Mono` (500, 600) strictly for Title Case section indices (`01 / Experience`), production impact metrics, date ranges, and stack identifiers without wide-tracking ALL-CAPS shouting.
 
 ## Written Reasons for Major Visual Decisions (R-31)
 - Color palette: Slate neutrals plus one royal cobalt accent unify the developer portfolio with the client consulting domain while keeping WCAG AA contrast above 6.3:1 for text and 4.2:1 for control borders in both themes.
-- Layout rhythm (RHYTHM 3): Six distinct section compositions prevent template repetition (1: asymmetric hero + production metrics ledger, 2: interactive tabbed SVG architecture blueprint viewer, 3: two-column sticky career timeline ledger, 4: horizontal specification matrix for tech stack, 5: searchable and filterable 12-project index with empty state, 6: compact academic strip + split contact form).
-- Architecture SVG diagrams: Inline theme-aware SVGs replace decorative Lottie animations so senior reviewers can inspect real service topology, message queues, and payment flows.
+- Layout rhythm (RHYTHM 3): Six distinct compositions prevent template repetition (1: asymmetric hero + production metrics ledger, 2: two-column sticky career timeline ledger, 3: horizontal specification matrix for tech stack, 4: searchable and filterable 13-project index with empty state, 5: compact 3-column academic strip, 6: split direct contact channels + validated form).
+- Confidentiality by design: Internal employer and client architecture blueprints or service topology diagrams are omitted so proprietary system boundaries stay private while impact remains grounded in verified production metrics.
 - Motion (MOTION 1): Instant CSS transitions on interactive states (150ms to 220ms) keep the page responsive, eliminate scroll hijacking, and respect `prefers-reduced-motion`.
 - Radii scale (R-11): Structured radii (`6px` tags/inputs, `10px` buttons/monogram, `14px` specification panels) distinguish controls from containers without uniform pill shapes.
 - Glassmorphism & elevation (R-10, R-12, R-13): Backdrop blur appears only on the sticky top header (1 element), glow is absent, and subtle shadow marks only elevated interactive controls.
