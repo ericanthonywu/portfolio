@@ -1,1252 +1,1348 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eric Anthony | Senior Backend &amp; AI Systems Engineer</title>
+  <meta name="google-site-verification" content="kkyhFfZhqOEVWKJLWyrQ_k2NZcy75c6O80vlYr0-Mj4">
+  <meta name="msvalidate.01" content="C9CACFBAC5EE894AD841CDD8C4CB39DA">
+  <meta name="title" content="Eric Anthony | Senior Backend &amp; AI Systems Engineer">
+  <meta name="description" content="Senior Backend and AI Systems Engineer in Jakarta with over 7 years building high-throughput microservices, payment systems, and AI workflows in Go, Node.js, Python, and Java.">
+  <meta name="author" content="Eric Anthony">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://ericanthonywu.github.io/portfolio/">
 
+  <meta name="geo.region" content="ID-JK">
+  <meta name="geo.placename" content="Jakarta, Indonesia">
+  <meta name="theme-color" content="#0b1120">
 
-    <title>Eric Anthony | AI-Native Senior Software Engineer</title>
-    <meta name="google-site-verification" content="kkyhFfZhqOEVWKJLWyrQ_k2NZcy75c6O80vlYr0-Mj4" />
-    <meta name="msvalidate.01" content="C9CACFBAC5EE894AD841CDD8C4CB39DA" />
-    <meta name="title" content="Eric Anthony | AI-Native Senior Software Engineer">
-    <meta name="description"
-        content="AI-Native Senior Software Engineer with 7+ years building distributed backend systems, autonomous AI agents & microservices in Node.js, Python, Go & Java. Open to freelance, full-time, and international relocation opportunities.">
-    <meta name="keywords"
-        content="Eric Anthony, AI-Native Engineer, Senior Software Engineer, Autonomous AI Agents, LLM Orchestration, Backend Architect, Node.js Developer, Python AI, Go Developer, Java Developer, Distributed Systems, Event-Driven Architecture, Kafka, CI/CD, Microservices, System Design, GoPay, Halodoc, Software Engineer Jakarta, Backend Developer Jakarta, Software Engineer Open to Relocation, Backend Engineer Willing to Relocate, Software Engineer Open to Work, Hire Backend Developer Jakarta, Freelance Developer Indonesia, Full-time Backend Role, Remote Backend Developer">
-    <meta name="author" content="Eric Anthony">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="googlebot" content="index, follow">
-    <link rel="canonical" href="https://ericanthonywu.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ericanthonywu.github.io/portfolio/">
+  <meta property="og:title" content="Eric Anthony | Senior Backend &amp; AI Systems Engineer">
+  <meta property="og:description" content="System architecture blueprints, distributed backend engineering track record (GoPay, Noice, 1Engage, Ajaib, Halodoc), and shipped AI workflows.">
+  <meta property="og:image" content="https://ericanthonywu.github.io/portfolio/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Eric Anthony: Senior Backend and AI Systems Engineer">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Eric Anthony Engineering Portfolio">
 
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://ericanthonywu.github.io/portfolio/">
+  <meta name="twitter:title" content="Eric Anthony | Senior Backend &amp; AI Systems Engineer">
+  <meta name="twitter:description" content="System architecture blueprints, distributed backend engineering track record, and shipped AI workflows in Go, Node.js, Python, and Java.">
+  <meta name="twitter:image" content="https://ericanthonywu.github.io/portfolio/icons/og-image.png">
 
-    <meta name="geo.region" content="ID">
-    <meta name="geo.placename" content="Jakarta, Indonesia">
-    <meta name="language" content="English">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-72x72.svg" type="image/svg+xml">
+  <link rel="icon" href="./icons/icon-192x192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ea_portfolio_theme');
+        var sysLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        var theme = (saved === 'light' || saved === 'dark') ? saved : (sysLight ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
 
-    <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#6c5ce7" media="(prefers-color-scheme: light)">
-    <meta name="color-scheme" content="dark">
-
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ericanthonywu.github.io/portfolio/">
-    <meta property="og:title" content="Eric Anthony | AI-Native Senior Software Engineer">
-    <meta property="og:description"
-        content="AI-Native Senior Engineer with 7+ years architecting distributed backend systems, autonomous AI workflows, and scalable microservices with Node.js, Python, Go & Java.">
-    <meta property="og:image" content="https://ericanthonywu.github.io/icons/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:alt" content="Eric Anthony | AI-Native Senior Software Engineer">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:site_name" content="Eric Anthony - Portfolio">
-
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://ericanthonywu.github.io/portfolio/">
-    <meta name="twitter:title" content="Eric Anthony | AI-Native Senior Software Engineer">
-    <meta name="twitter:description"
-        content="AI-Native Senior Backend Engineer architecting distributed systems, autonomous AI agents, and microservices with Node.js, Python, Go & Java.">
-    <meta name="twitter:image" content="https://ericanthonywu.github.io/icons/og-image.png">
-
-
-    <link rel="manifest" href="./manifest.json">
-    <link rel="icon" href="./icons/icon-72x72.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="./icons/icon-192x192.svg">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Eric Anthony">
-    <meta name="application-name" content="Eric Anthony">
-    <meta name="msapplication-TileColor" content="#0a0a0f">
-
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload"
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        as="style">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
-    <link rel="preload" href="styles.css" as="style">
-    <link rel="preload" href="script.min.js" as="script">
-
-    <link rel="stylesheet" href="styles.css">
-    <script>
-        (function () {
-            var d = document.documentElement;
-            d.classList.add('js');
-            // Refresh always restarts at the top: browser scroll restoration
-            // races the reveal/ScrollTrigger setup and leaves mid-page content
-            // blank. Deep links (#section) still navigate normally.
-            if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-            if (!location.hash) window.scrollTo(0, 0);
-
-            // On localhost dev server: unregister any leftover Service Worker
-            // so local dev never hangs on stale SW interception or ERR_EMPTY_RESPONSE
-            if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
-                if ('serviceWorker' in navigator) {
-                    navigator.serviceWorker.getRegistrations().then(function (regs) {
-                        for (var i = 0; i < regs.length; i++) regs[i].unregister();
-                    });
-                }
-            }
-
-            // Safety net: if the main bundle never boots (network/CDN failure),
-            // drop the .js gate so all content becomes visible again.
-            setTimeout(function () {
-                if (!window.__eaBooted) d.classList.remove('js');
-            }, 2500);
-        })();
-    </script>
-    <script src="https://unpkg.com/@lottiefiles/lottie-player@2.0.8/dist/lottie-player.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
 </head>
-
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Skip link for keyboard/screen-reader users (UI/UX Pro Max: skip-links rule) -->
-    <a href="#about" class="skip-link">Skip to main content</a>
+  <header class="header" id="top">
+    <div class="header__inner">
+      <a href="#top" class="brand" aria-label="Eric Anthony Portfolio Home">
+        <span class="brand__mark" aria-hidden="true">EA</span>
+        <span class="brand__text">
+          <span class="brand__name">ERIC ANTHONY</span>
+          <span class="brand__role">Backend &amp; AI Systems</span>
+        </span>
+      </a>
 
-    <div class="preloader" id="preloader" aria-hidden="true">
-        <div class="preloader__content">
-            <div class="preloader__logo">
-                <span class="preloader__bracket">&lt;</span>EA<span class="preloader__bracket"> /&gt;</span>
-            </div>
-            <div class="preloader__bar"><span class="preloader__bar-fill" id="preloaderBar"></span></div>
-            <div class="preloader__percent" id="preloaderPercent">0%</div>
-        </div>
-    </div>
-
-    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
-
-    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
-
-    <div class="cursor-glow" id="cursorGlow"></div>
-
-
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="#hero" class="nav__logo">
-                <span class="nav__logo-bracket">&lt;</span>EA<span class="nav__logo-bracket"> /&gt;</span>
+      <nav class="nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a href="#architecture" class="nav__link">Architecture</a></li>
+          <li><a href="#experience" class="nav__link">Experience</a></li>
+          <li><a href="#stack" class="nav__link">Tech Stack</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#education" class="nav__link">Education</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+          <li>
+            <a href="https://ericanthonywu.github.io/" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--external">
+              <span>Client Services</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
             </a>
-            <div class="nav__links" id="navLinks">
-                <a href="#about" class="nav__link">About</a>
-                <a href="#skills" class="nav__link">Skills</a>
-                <a href="#experience" class="nav__link">Experience</a>
-                <a href="#portfolio" class="nav__link">Portfolio</a>
-                <a href="https://ericanthonywu.github.io/" class="nav__link nav__link--client" target="_blank" rel="noopener noreferrer" style="color: #60a5fa; font-weight: 600;">Client Services ↗</a>
-                <a href="#contact" class="nav__link nav__link--cta">Contact Me</a>
-            </div>
-            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="true" aria-label="Current theme: dark. Switch to light theme">
+          <svg class="theme-toggle__icon--moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="theme-toggle__icon--sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <span id="themeToggleLabel">Dark</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <ul class="mobile-drawer__list">
+        <li><a href="#architecture" class="mobile-drawer__link">Architecture Blueprints</a></li>
+        <li><a href="#experience" class="mobile-drawer__link">Career Timeline</a></li>
+        <li><a href="#stack" class="mobile-drawer__link">Technical Stack</a></li>
+        <li><a href="#projects" class="mobile-drawer__link">Shipped Projects (13)</a></li>
+        <li><a href="#education" class="mobile-drawer__link">Academic Background</a></li>
+        <li>
+          <a href="https://ericanthonywu.github.io/" target="_blank" rel="noopener noreferrer" class="mobile-drawer__link">
+            <span>Client Consulting Site</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+        </li>
+        <li><a href="#contact" class="mobile-drawer__link mobile-drawer__link--cta">Send a Message</a></li>
+      </ul>
     </nav>
+  </div>
 
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__intro">
+          <h1 class="hero__title" id="hero-heading">
+            Eric Anthony
+            <span class="hero__role">Senior Backend &amp; AI Systems Engineer</span>
+          </h1>
 
-    <section class="hero" id="hero">
-        <div class="hero__bg" id="heroBg">
-            <canvas class="hero__gl" id="heroGL" aria-hidden="true"></canvas>
-            <div class="hero__grid"></div>
-            <div class="hero__orb hero__orb--1"></div>
-            <div class="hero__orb hero__orb--2"></div>
-            <div class="hero__orb hero__orb--3"></div>
-            <canvas class="hero__mesh" id="heroMesh" aria-hidden="true"></canvas>
+          <p class="hero__summary">
+            I design and run distributed backend microservices, payment and insurance platforms, and automated AI workflows in <strong>Go, Node.js, Python, and Java</strong>. On the frontend, I build web interfaces with <strong>React and Next.js</strong>. Over 7 years of production engineering across GoTo Financial (GoPay), Noice, 1Engage, Ajaib, and Halodoc.
+          </p>
+
+          <div class="hero__status">
+            <span class="hero__status-dot" aria-hidden="true"></span>
+            <span>Based in Jakarta, Indonesia. Open to senior engineering roles, architecture consulting, and international relocation (including Dubai and Australia).</span>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#architecture" class="btn btn--primary">Inspect System Architectures</a>
+            <a href="#experience" class="btn btn--secondary">Read Career Timeline</a>
+          </div>
         </div>
-        <div class="hero__container">
-            <div class="hero__text">
-            <div class="hero__badge animate-in">
-                <span class="hero__badge-dot"></span>
-                Open to freelance, full-time, and relocation
+
+        <aside class="spec-ledger" aria-label="Verified production engineering outcomes">
+          <div class="spec-ledger__header">
+            <h2 class="spec-ledger__title">Verified Production Impact</h2>
+            <span class="spec-ledger__code">Record / 2019 to 2026</span>
+          </div>
+          <ul class="spec-ledger__list">
+            <li class="spec-ledger__item">
+              <div class="spec-ledger__row">
+                <span class="spec-ledger__metric">~30% lower API latency</span>
+                <span class="spec-ledger__org">GoPay</span>
+              </div>
+              <p class="spec-ledger__detail">Optimized homepage backend services inside GoPay Insurance Server-Driven UI (SDUI).</p>
+            </li>
+            <li class="spec-ledger__item">
+              <div class="spec-ledger__row">
+                <span class="spec-ledger__metric">~80% lower Redis spend</span>
+                <span class="spec-ledger__org">Noice</span>
+              </div>
+              <p class="spec-ledger__detail">Redesigned Redis data structures, eviction policies, and key TTLs on high-traffic audio services.</p>
+            </li>
+            <li class="spec-ledger__item">
+              <div class="spec-ledger__row">
+                <span class="spec-ledger__metric">+15 to 20% conversion</span>
+                <span class="spec-ledger__org">GoPay</span>
+              </div>
+              <p class="spec-ledger__detail">Connected policy eligibility services to customer segmentation for personalized insurance offers.</p>
+            </li>
+            <li class="spec-ledger__item">
+              <div class="spec-ledger__row">
+                <span class="spec-ledger__metric">~30% faster ops &amp; setup</span>
+                <span class="spec-ledger__org">Ajaib &amp; 1Engage</span>
+              </div>
+              <p class="spec-ledger__detail">Cut incident response time with New Relic at Ajaib and standardized Go/Node service templates at 1Engage.</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="architecture" aria-labelledby="arch-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">01 / System Architecture</span>
+          <h2 class="section-title" id="arch-heading">Production Architecture Blueprints</h2>
+          <p class="section-lead">
+            Service boundaries, message queues, and external integrations from three commercial systems I built and maintained in production.
+          </p>
+        </div>
+
+        <div class="arch-tabs" role="tablist" aria-label="System architecture blueprints">
+          <button type="button" class="arch-tab" role="tab" id="tab-gopay" aria-selected="true" aria-controls="panel-gopay" tabindex="0">
+            <span class="arch-tab__num">01</span>
+            <span>GoPay Digital Insurance &amp; SDUI</span>
+          </button>
+          <button type="button" class="arch-tab" role="tab" id="tab-1engage" aria-selected="false" aria-controls="panel-1engage" tabindex="-1">
+            <span class="arch-tab__num">02</span>
+            <span>1Engage Broadcast &amp; WebRTC</span>
+          </button>
+          <button type="button" class="arch-tab" role="tab" id="tab-luxeweek" aria-selected="false" aria-controls="panel-luxeweek" tabindex="-1">
+            <span class="arch-tab__num">03</span>
+            <span>The Luxe Week Checkout &amp; AI Pipeline</span>
+          </button>
+        </div>
+
+        <div class="arch-panel" role="tabpanel" id="panel-gopay" aria-labelledby="tab-gopay">
+          <div class="arch-panel__top">
+            <div>
+              <h3 class="arch-panel__title">GoPay Digital Insurance Issuance &amp; Auto-Debit Platform</h3>
+              <p class="arch-panel__context">GoTo Financial (GoPay) · Go Microservices · SDUI · Insurer Integrations</p>
             </div>
-            <h1 class="hero__title animate-in">
-                <span class="hero__title-line">Hi, I'm <span class="hero__name">Eric Anthony</span></span>
-                <span class="hero__title-line hero__title-line--sub">AI-Native Senior Software Engineer</span>
-            </h1>
-            <p class="hero__description animate-in">
-                I build distributed backend systems, <strong>autonomous AI agents</strong>, and full-stack web applications.
-                My work focuses on <strong>AI-native workflows</strong> and <strong>backend architecture</strong> using <strong>Node.js, Python, Go, and Java</strong>, with <strong>React and Next.js</strong> on the frontend.
+          </div>
+
+          <div class="arch-diagram-frame" tabindex="0" role="region" aria-label="GoPay Digital Insurance service topology diagram">
+            <svg class="arch-svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="svg-gopay-title">
+              <title id="svg-gopay-title">GoPay Insurance architecture connecting mobile SDUI client to Go aggregator and billing services, customer segmentation, reconciliation worker, and external insurer APIs.</title>
+              <defs>
+                <marker id="arrow-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--border-control)"></path>
+                </marker>
+              </defs>
+
+              <path d="M 204 126 L 228 126 L 228 82 L 250 82" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
+              <path d="M 204 154 L 228 154 L 228 198 L 250 198" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
+              <line x1="456" y1="82" x2="498" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></line>
+              <line x1="456" y1="198" x2="498" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></line>
+              <path d="M 684 82 L 704 82 L 704 126 L 722 126" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
+              <path d="M 684 198 L 704 198 L 704 154 L 722 154" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-a)"></path>
+
+              <rect x="20" y="98" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
+              <text x="34" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">GoPay Mobile App</text>
+              <text x="34" y="146" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">SDUI Client Views</text>
+              <text x="34" y="164" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Acquisition &amp; Claims</text>
+
+              <rect x="252" y="40" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
+              <text x="266" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">SDUI Homepage API</text>
+              <text x="266" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Go · Eligibility Engine</text>
+              <text x="266" y="106" fill="var(--accent-text)" font-family="var(--font-mono)" font-size="10.5">~30% lower API latency</text>
+
+              <rect x="252" y="156" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
+              <text x="266" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Policy &amp; Billing Core</text>
+              <text x="266" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Go · Auto-Debit Rules</text>
+              <text x="266" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Standardized lifecycle</text>
+
+              <rect x="500" y="40" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
+              <text x="514" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Segmentation Platform</text>
+              <text x="514" y="88" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Personalized Offers</text>
+              <text x="514" y="106" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">+15 to 20% conversion</text>
+
+              <rect x="500" y="156" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
+              <text x="514" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Reconciliation &amp; Alerts</text>
+              <text x="514" y="204" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Payment Consistency</text>
+              <text x="514" y="222" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Automated monitoring</text>
+
+              <rect x="724" y="98" width="136" height="84" rx="8" fill="var(--diag-ok-bg)" stroke="var(--status-text)" stroke-width="1.7"></rect>
+              <text x="738" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Insurer APIs</text>
+              <text x="738" y="146" fill="var(--status-text)" font-family="var(--font-mono)" font-size="11">OONA &amp; Partners</text>
+              <text x="738" y="164" fill="var(--status-text)" font-family="var(--font-mono)" font-size="10.5">Policy Issuance</text>
+            </svg>
+          </div>
+          <p class="arch-scroll-hint">Swipe horizontally to inspect the full diagram.</p>
+
+          <div class="arch-notes">
+            <div class="arch-note">
+              <span class="arch-note__label">Problem &amp; Constraint</span>
+              <p>Multiple digital insurance products shared one high-traffic mobile entry point while relying on external insurer APIs and recurring subscription billing.</p>
+            </div>
+            <div class="arch-note">
+              <span class="arch-note__label">Architectural Decision</span>
+              <p>Streamlined SDUI homepage payload assembly, connected customer segmentation to eligibility checks, and standardized recurring subscription rules via RFCs and ADRs.</p>
+            </div>
+            <div class="arch-note">
+              <span class="arch-note__label">Measured Outcome</span>
+              <p>Cut homepage API latency by ~30%, raised offer conversion by ~15 to 20%, and reduced engineer onboarding time by ~25%. Every launch shipped with zero critical incidents.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="arch-panel" role="tabpanel" id="panel-1engage" aria-labelledby="tab-1engage" hidden>
+          <div class="arch-panel__top">
+            <div>
+              <h3 class="arch-panel__title">1Engage Omnichannel Broadcast &amp; Browser Contact Center</h3>
+              <p class="arch-panel__context">Sinarmas Group · Go, NestJS, Next.js · WebRTC, Socket.IO &amp; Meta APIs</p>
+            </div>
+            <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer" class="arch-panel__link">
+              <span>Visit 1engage.ai</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="arch-diagram-frame" tabindex="0" role="region" aria-label="1Engage omnichannel broadcast and WebRTC call center diagram">
+            <svg class="arch-svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="svg-1engage-title">
+              <title id="svg-1engage-title">1Engage architecture connecting Next.js operator console and browser softphone to Go and NestJS APIs, WebRTC Socket.IO call router, broadcast queue workers, and Meta Cloud APIs.</title>
+              <defs>
+                <marker id="arrow-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--border-control)"></path>
+                </marker>
+              </defs>
+
+              <line x1="204" y1="82" x2="250" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
+              <line x1="204" y1="198" x2="250" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
+              <line x1="456" y1="82" x2="498" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
+              <line x1="456" y1="198" x2="498" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></line>
+              <path d="M 684 82 L 704 82 L 704 126 L 722 126" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></path>
+              <path d="M 684 198 L 704 198 L 704 154 L 722 154" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-b)"></path>
+
+              <rect x="20" y="40" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
+              <text x="34" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Next.js Web Console</text>
+              <text x="34" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Campaigns &amp; Chatbots</text>
+              <text x="34" y="106" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Multi-tenant SaaS UI</text>
+
+              <rect x="20" y="156" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
+              <text x="34" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Browser Softphone</text>
+              <text x="34" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Live Agent Audio Queue</text>
+              <text x="34" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">No physical PBX phones</text>
+
+              <rect x="252" y="40" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
+              <text x="266" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Core SaaS &amp; CDP APIs</text>
+              <text x="266" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Go &amp; NestJS (TypeScript)</text>
+              <text x="266" y="106" fill="var(--accent-text)" font-family="var(--font-mono)" font-size="10.5">Shared telemetry base</text>
+
+              <rect x="252" y="156" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
+              <text x="266" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Signaling &amp; Call Router</text>
+              <text x="266" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">WebRTC &amp; Socket.IO</text>
+              <text x="266" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Agent presence &amp; routing</text>
+
+              <rect x="500" y="40" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
+              <text x="514" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Broadcast Queue</text>
+              <text x="514" y="88" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Concurrency Control</text>
+              <text x="514" y="106" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Retry &amp; failure recovery</text>
+
+              <rect x="500" y="156" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
+              <text x="514" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Voice &amp; Session State</text>
+              <text x="514" y="204" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Queue &amp; Call Ledger</text>
+              <text x="514" y="222" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Live distribution</text>
+
+              <rect x="724" y="98" width="136" height="84" rx="8" fill="var(--diag-ok-bg)" stroke="var(--status-text)" stroke-width="1.7"></rect>
+              <text x="738" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Meta Cloud API</text>
+              <text x="738" y="146" fill="var(--status-text)" font-family="var(--font-mono)" font-size="11">WhatsApp &amp; Voice</text>
+              <text x="738" y="164" fill="var(--status-text)" font-family="var(--font-mono)" font-size="10.5">Templates &amp; Calls</text>
+            </svg>
+          </div>
+          <p class="arch-scroll-hint">Swipe horizontally to inspect the full diagram.</p>
+
+          <div class="arch-notes">
+            <div class="arch-note">
+              <span class="arch-note__label">Problem &amp; Constraint</span>
+              <p>Enterprise teams needed high-volume verified WhatsApp broadcasting and inbound customer voice support in one browser workspace without PBX desk hardware.</p>
+            </div>
+            <div class="arch-note">
+              <span class="arch-note__label">Architectural Decision</span>
+              <p>Built the Next.js web app from scratch and queued campaign bursts behind Go and Node.js workers. Live agent audio routed directly through WebRTC and Socket.IO.</p>
+            </div>
+            <div class="arch-note">
+              <span class="arch-note__label">Measured Outcome</span>
+              <p>Launched multi-tenant messaging and voice operations for enterprise and telco clients while cutting new microservice setup time by ~30% with a shared boilerplate.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="arch-panel" role="tabpanel" id="panel-luxeweek" aria-labelledby="tab-luxeweek" hidden>
+          <div class="arch-panel__top">
+            <div>
+              <h3 class="arch-panel__title">The Luxe Week Multi-Currency Booking &amp; 24/7 AI Lead Pipeline</h3>
+              <p class="arch-panel__context">Global Travel Platform · Next.js, Node.js, Python · Stripe &amp; CloseCRM</p>
+            </div>
+            <a href="https://www.theluxeweek.com" target="_blank" rel="noopener noreferrer" class="arch-panel__link">
+              <span>Visit theluxeweek.com</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="arch-diagram-frame" tabindex="0" role="region" aria-label="The Luxe Week checkout and AI lead qualification diagram">
+            <svg class="arch-svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-labelledby="svg-luxe-title">
+              <title id="svg-luxe-title">The Luxe Week architecture connecting Next.js storefront to Node.js multi-currency booking API, Python 24/7 AI assistant, Stripe payments, PostgreSQL on AWS, and CloseCRM.</title>
+              <defs>
+                <marker id="arrow-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--border-control)"></path>
+                </marker>
+              </defs>
+
+              <path d="M 204 126 L 228 126 L 228 82 L 250 82" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
+              <path d="M 204 154 L 228 154 L 228 198 L 250 198" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
+              <line x1="456" y1="82" x2="498" y2="82" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></line>
+              <line x1="456" y1="198" x2="498" y2="198" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></line>
+              <path d="M 684 82 L 704 82 L 704 126 L 722 126" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
+              <path d="M 684 198 L 704 198 L 704 154 L 722 154" fill="none" stroke="var(--border-control)" stroke-width="1.8" marker-end="url(#arrow-c)"></path>
+
+              <rect x="20" y="98" width="184" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--border-control)" stroke-width="1.6"></rect>
+              <text x="34" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Next.js Storefront</text>
+              <text x="34" y="146" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Mobile &amp; Web Booking</text>
+              <text x="34" y="164" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Replaced legacy Strapi</text>
+
+              <rect x="252" y="40" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
+              <text x="266" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Booking &amp; Billing API</text>
+              <text x="266" y="88" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Node.js · Installments</text>
+              <text x="266" y="106" fill="var(--accent-text)" font-family="var(--font-mono)" font-size="10.5">USD, EUR, GBP checkouts</text>
+
+              <rect x="252" y="156" width="204" height="84" rx="8" fill="var(--diag-node-bg)" stroke="var(--accent-text)" stroke-width="1.8"></rect>
+              <text x="266" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">24/7 AI Lead Assistant</text>
+              <text x="266" y="204" fill="var(--ink-secondary)" font-family="var(--font-mono)" font-size="11">Python AI Service</text>
+              <text x="266" y="222" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Answers &amp; qualifies buyers</text>
+
+              <rect x="500" y="40" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
+              <text x="514" y="68" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">Stripe Payment Rail</text>
+              <text x="514" y="88" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Apple Pay &amp; Google Pay</text>
+              <text x="514" y="106" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Multi-currency webhooks</text>
+
+              <rect x="500" y="156" width="184" height="84" rx="8" fill="var(--diag-data-bg)" stroke="var(--accent-text)" stroke-width="1.6"></rect>
+              <text x="514" y="184" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">PostgreSQL on AWS</text>
+              <text x="514" y="204" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="11">Bookings &amp; Chat Context</text>
+              <text x="514" y="222" fill="var(--accent-on-tint)" font-family="var(--font-mono)" font-size="10.5">Inventory &amp; schedules</text>
+
+              <rect x="724" y="98" width="136" height="84" rx="8" fill="var(--diag-ok-bg)" stroke="var(--status-text)" stroke-width="1.7"></rect>
+              <text x="738" y="126" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="700">CloseCRM Sync</text>
+              <text x="738" y="146" fill="var(--status-text)" font-family="var(--font-mono)" font-size="11">Qualified Leads</text>
+              <text x="738" y="164" fill="var(--status-text)" font-family="var(--font-mono)" font-size="10.5">Sales pipeline</text>
+            </svg>
+          </div>
+          <p class="arch-scroll-hint">Swipe horizontally to inspect the full diagram.</p>
+
+          <div class="arch-notes">
+            <div class="arch-note">
+              <span class="arch-note__label">Problem &amp; Constraint</span>
+              <p>A legacy Strapi setup slowed down mobile bookings, lacked multi-currency installment checkouts, and missed overnight buyer inquiries across international timezones.</p>
+            </div>
+            <div class="arch-note">
+              <span class="arch-note__label">Architectural Decision</span>
+              <p>Migrated to Next.js, Node.js, and PostgreSQL on AWS with Stripe USD, EUR, and GBP installments and mobile wallets. Built a 24/7 Python AI assistant synced to CloseCRM.</p>
+            </div>
+            <div class="arch-note">
+              <span class="arch-note__label">Measured Outcome</span>
+              <p>International travelers complete installment bookings directly on mobile while overnight inquiries are answered, qualified, and pushed into CloseCRM automatically.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">02 / Experience</span>
+          <h2 class="section-title" id="exp-heading">Production Career Timeline</h2>
+          <p class="section-lead">
+            Seven-plus years shipping backend architecture, fintech and health-tech platforms, and B2B SaaS products from scratch and inside large engineering organizations.
+          </p>
+        </div>
+
+        <div class="career-layout">
+          <aside class="career-aside" aria-label="Engineering approach">
+            <p class="career-aside__bio">
+              I focus on distributed backend systems and AI-assisted product workflows. I am equally comfortable designing greenfield platforms from zero and taking over legacy monoliths to cut latency and cloud waste.
             </p>
-            <div class="hero__actions animate-in">
-                <a href="#portfolio" class="btn btn--primary">
-                    <span>See Selected Projects</span>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="12" y1="5" x2="12" y2="19"></line>
-                        <polyline points="19 12 12 19 5 12"></polyline>
-                    </svg>
-                </a>
-                <a href="#contact" class="btn btn--secondary">
-                    <span>Send a Message</span>
-                </a>
+            <div class="career-aside__principles">
+              <h3>Operating Principles</h3>
+              <ul>
+                <li>Evaluate architecture by total cost of ownership and operational simplicity.</li>
+                <li>Fix root causes in data structures, queries, and boundaries rather than adding server spend.</li>
+                <li>Document cross-team decisions in clear RFCs and ADRs so the next engineer can extend systems safely.</li>
+              </ul>
             </div>
-            <div class="hero__stats animate-in">
-                <div class="hero__stat">
-                    <span class="hero__stat-number" data-start-year="2019">0</span><span
-                        class="hero__stat-plus">+</span>
-                    <span class="hero__stat-label">Years Experience</span>
-                </div>
-                <div class="hero__stat-divider"></div>
-                <div class="hero__stat">
-                    <span class="hero__stat-number" data-count="10">0</span><span class="hero__stat-plus">+</span>
-                    <span class="hero__stat-label">Projects Delivered</span>
-                </div>
-                <div class="hero__stat-divider"></div>
-                <div class="hero__stat">
-                    <span class="hero__stat-number" data-count="5">0</span><span class="hero__stat-plus">+</span>
-                    <span class="hero__stat-label">Companies Served</span>
-                </div>
-            </div>
-            </div>
-            <div class="hero__lottie animate-in">
-                <lottie-player src="animations/hero-coding.json"
-                    background="transparent" speed="0.8" style="width: 260px; height: 260px; max-width: 100%;" loop
-                    autoplay></lottie-player>
-            </div>
-        </div>
-        <div class="hero__scroll">
-            <span>Scroll down</span>
-            <div class="hero__scroll-line"></div>
-        </div>
-    </section>
+          </aside>
 
-
-    <main id="main-content">
-    <section class="about section" id="about">
-        <div class="container">
-            <div class="section__header animate-in">
-                <span class="section__label">01 / About</span>
-                <h2 class="section__title">A Bit<br>About Me</h2>
-            </div>
-            <div class="about__content">
-                <div class="about__text animate-in">
-                    <p class="about__lead">
-                        I'm a <strong>Jakarta-based, AI-native software engineer & backend architect</strong> with over <span
-                            class="dynamic-years">7</span> years of hands-on experience
-                        shipping production systems in fintech, health-tech, and e-commerce.
-                    </p>
-                    <p>
-                        At <strong>GoPay</strong>, I build and maintain core backend services for the
-                        digital insurance platform. My work covers customer acquisition, policy lifecycle, and recurring
-                        subscriptions. Before GoPay, I built authentication and KYC flows at
-                        <strong>Ajaib</strong>. At <strong>Halodoc</strong>, I helped migrate legacy monoliths
-                        into microservices. At <strong>1Engage</strong>, I built a WhatsApp broadcasting SaaS
-                        and a browser call center from scratch.
-                    </p>
-                    <p>
-                        Along the way I've managed to cut Redis costs by 80%, shave 30% off API response times,
-                        and ship new features with zero critical incidents. I'm equally comfortable building
-                        greenfield systems entirely from scratch as I am jumping into complex, legacy codebases
-                        to maintain and scale them. I care about writing code that's clean, easy to maintain,
-                        and actually solves the problem.
-                    </p>
-                    <p>
-                        Right now I'm getting into <strong>AI development and infrastructure</strong> on the side,
-                        but my bread and butter is still backend engineering. I'm always open to exploring complex
-                        technical challenges and collaborating with global teams, with a particular interest
-                        in the tech ecosystems of Dubai and Australia.
-                    </p>
-                </div>
-                <div class="about__highlights animate-in">
-                    <div class="about__highlight-card">
-                        <div class="about__highlight-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-                            </svg>
-                        </div>
-                        <h3>Scalable Architecture</h3>
-                        <p>Designed and scaled systems handling millions of users, from migrating legacy monoliths to
-                            modern microservices, to building SaaS platforms from scratch.</p>
-                    </div>
-                    <div class="about__highlight-card">
-                        <div class="about__highlight-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
-                                <line x1="8" y1="21" x2="16" y2="21" />
-                                <line x1="12" y1="17" x2="12" y2="21" />
-                            </svg>
-                        </div>
-                        <h3>Full-Stack Capable</h3>
-                        <p>Backend is my thing, but I can hold my own in React, Next.js, and React Native when needed.
-                        </p>
-                    </div>
-                    <div class="about__highlight-card">
-                        <div class="about__highlight-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                                <circle cx="9" cy="7" r="4" />
-                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                            </svg>
-                        </div>
-                        <h3>Team Leadership</h3>
-                        <p>I write RFCs, help junior devs level up, and make sure architecture decisions stick across
-                            teams.</p>
-                    </div>
-                    <div class="about__highlight-card">
-                        <div class="about__highlight-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <circle cx="12" cy="12" r="6"></circle>
-                                <circle cx="12" cy="12" r="2"></circle>
-                            </svg>
-                        </div>
-                        <h3>Engineering Mindset</h3>
-                        <p>I judge every technical decision by its total cost of ownership: pragmatism over hype,
-                            root-cause fixes over quick patches, and simple designs the next engineer can extend
-                            safely.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="skills section" id="skills">
-        <div class="container">
-            <div class="section__header section__header--with-lottie animate-in">
-                <div class="section__header-text">
-                    <span class="section__label">02 / Skills</span>
-                    <h2 class="section__title">Tech Stack &<br>Expertise</h2>
-                </div>
-                <div class="section__header-lottie">
-                    <lottie-player src="animations/skills-network.json"
-                        background="transparent" speed="0.6" style="width: 120px; height: 120px;" loop
-                        autoplay></lottie-player>
-                </div>
-            </div>
-            <div class="skills__grid">
-                <div class="skills__category skills__category--languages animate-in">
-                    <h3 class="skills__category-title">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="16 18 22 12 16 6" />
-                            <polyline points="8 6 2 12 8 18" />
-                        </svg>
-                        Languages
-                    </h3>
-                    <div class="skills__tags">
-                        <span class="skills__tag">JavaScript</span>
-                        <span class="skills__tag">TypeScript</span>
-                        <span class="skills__tag">Go</span>
-                        <span class="skills__tag">Java</span>
-                    </div>
-                </div>
-                <div class="skills__category skills__category--frameworks animate-in">
-                    <h3 class="skills__category-title">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
-                            </path>
-                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                        </svg>
-                        Frameworks &amp; Runtime
-                    </h3>
-                    <div class="skills__tags">
-                        <span class="skills__tag">Node.js</span>
-                        <span class="skills__tag">Express</span>
-                        <span class="skills__tag">NestJS</span>
-                        <span class="skills__tag">Spring Boot</span>
-                        <span class="skills__tag">React</span>
-                        <span class="skills__tag">Next.js</span>
-                        <span class="skills__tag">React Native</span>
-                    </div>
-                </div>
-                <div class="skills__category skills__category--databases animate-in">
-                    <h3 class="skills__category-title">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <ellipse cx="12" cy="5" rx="9" ry="3" />
-                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
-                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
-                        </svg>
-                        Databases &amp; Message Brokers
-                    </h3>
-                    <div class="skills__tags">
-                        <span class="skills__tag">PostgreSQL</span>
-                        <span class="skills__tag">MongoDB</span>
-                        <span class="skills__tag">Redis</span>
-                        <span class="skills__tag">ElasticSearch</span>
-                        <span class="skills__tag">Kafka / RabbitMQ</span>
-                    </div>
-                </div>
-                <div class="skills__category skills__category--cloud animate-in">
-                    <h3 class="skills__category-title">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
-                        </svg>
-                        Cloud &amp; DevOps
-                    </h3>
-                    <div class="skills__tags">
-                        <span class="skills__tag">AWS</span>
-                        <span class="skills__tag">Google Cloud</span>
-                        <span class="skills__tag">Kubernetes</span>
-                        <span class="skills__tag">Docker</span>
-                        <span class="skills__tag">CI/CD Pipelines</span>
-                        <span class="skills__tag">Observability</span>
-                    </div>
-                </div>
-                <div class="skills__category skills__category--specializations animate-in">
-                    <h3 class="skills__category-title">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                        </svg>
-                        Specializations
-                    </h3>
-                    <div class="skills__tags">
-                        <span class="skills__tag">Distributed Systems</span>
-                        <span class="skills__tag">Event-Driven Architecture</span>
-                        <span class="skills__tag">High Concurrency</span>
-                        <span class="skills__tag">Clean Architecture</span>
-                        <span class="skills__tag">WebRTC &amp; WebSockets</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="experience section" id="experience">
-        <div class="container">
-            <div class="section__header section__header--with-lottie animate-in">
-                <div class="section__header-text">
-                    <span class="section__label">03 / Experience</span>
-                    <h2 class="section__title">Professional<br>Journey</h2>
-                </div>
-                <div class="section__header-lottie">
-                    <lottie-player src="animations/experience-rocket.json"
-                        background="transparent" speed="0.7" style="width: 110px; height: 110px;" loop
-                        autoplay></lottie-player>
-                </div>
-            </div>
-            <div class="experience__timeline" id="experienceTimeline">
-                <div class="experience__progress" id="experienceProgress" aria-hidden="true">
-                    <span class="experience__progress-line" id="experienceProgressLine"></span>
-                    <span class="experience__packet" id="experiencePacket"></span>
-                </div>
-
-                <div class="experience__item animate-in">
-                    <div class="experience__marker">
-                        <div class="experience__dot experience__dot--active"></div>
-                        <div class="experience__line"></div>
-                    </div>
-                    <div class="experience__card">
-                        <div class="experience__header">
-                            <div>
-                                <h3 class="experience__company"><a href="https://www.gotocompany.com" target="_blank"
-                                        rel="noopener noreferrer" class="experience__company-link">GoTo Financial
-                                        (GoPay)</a></h3>
-                                <p class="experience__role">Software Engineer, Backend</p>
-                            </div>
-                            <span class="experience__date">Apr 2025 – Present</span>
-                        </div>
-                        <div class="experience__details">
-                            <p class="experience__summary">Backend engineer on the GoPay Insurance team. I build core systems that support multiple insurance products and user flows.</p>
-                            <ul class="experience__list">
-                                <li>Built and maintained core backend services for the digital insurance platform. These services handle customer acquisition, policy lifecycle, and recurring subscriptions.</li>
-                                <li>Delivered multiple insurance products end-to-end with product, operations, and external insurers. Shipped each launch to production with <strong>zero critical launch incidents</strong>.</li>
-                                <li>Improved homepage backend performance within the <strong>Server-Driven UI (SDUI)</strong> architecture. This cut API latency by <strong>~30%</strong> and improved reliability.</li>
-                                <li>Designed backend systems for eligibility evaluation, policy issuance, and insurer integrations. Integrated the customer-segmentation platform to personalize offers, which improved insurance conversion by <strong>~15–20%</strong>.</li>
-                                <li>Improved payment consistency, automated reconciliation workflows, and strengthened monitoring to resolve systemic issues affecting customer policies.</li>
-                                <li>Standardized business rules and simplified legacy recurring-subscription systems. This cut onboarding time for new engineers by <strong>~25%</strong>.</li>
-                                <li>Wrote technical design documents (RFCs and ADRs) that guided architectural decisions across multiple teams.</li>
-                            </ul>
-                            <div class="experience__tags">
-                                <span>Go</span><span>Microservices</span><span>System
-                                    Design</span><span>RFC/ADR</span><span>Fintech</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="experience__item animate-in">
-                    <div class="experience__marker">
-                        <div class="experience__dot"></div>
-                        <div class="experience__line"></div>
-                    </div>
-                    <div class="experience__card">
-                        <div class="experience__header">
-                            <div>
-                                <h3 class="experience__company"><a href="https://www.noice.id" target="_blank"
-                                        rel="noopener noreferrer" class="experience__company-link">Noice</a></h3>
-                                <p class="experience__role">Senior Software Engineer, Backend</p>
-                            </div>
-                            <span class="experience__date">Jan 2025 – Apr 2025</span>
-                        </div>
-                        <div class="experience__details">
-                            <p class="experience__summary">Maintained and scaled production microservices for
-                                Indonesia's multi-vertical audio platform serving millions of users.</p>
-                            <ul class="experience__list">
-                                <li>Reduced Redis infrastructure costs by <strong>~80%</strong> through data structure
-                                    optimization, eviction policies, and TTL strategies</li>
-                                <li>Designed custom KrakenD API Gateway plugins in Go and revamped Android IAP
-                                    subscription backend with Pub/Sub reconciliation pipelines</li>
-                            </ul>
-                            <div class="experience__tags">
-                                <span>Go</span><span>NestJS</span><span>Redis</span><span>KrakenD</span><span>Pub/Sub</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="experience__item animate-in">
-                    <div class="experience__marker">
-                        <div class="experience__dot"></div>
-                        <div class="experience__line"></div>
-                    </div>
-                    <div class="experience__card">
-                        <div class="experience__header">
-                            <div>
-                                <h3 class="experience__company"><a href="https://1engage.ai" target="_blank"
-                                        rel="noopener noreferrer" class="experience__company-link">1Engage</a></h3>
-                                <p class="experience__role">Senior Software Engineer, Fullstack</p>
-                            </div>
-                            <span class="experience__date">Jan 2023 – Dec 2024</span>
-                        </div>
-                        <div class="experience__details">
-                            <p class="experience__summary">1Engage is a telecommunication startup under the Sinarmas
-                                Group providing customizable WhatsApp broadcasting, chatbot, customer data platform
-                                (CDP), and call services. My work centered on integrating with Meta APIs to create
-                                templates and send messages for broadcasting and voice calls.</p>
-                            <ul class="experience__list">
-                                <li>Built 1Engage's web platform from scratch in <strong>Next.js</strong> for enterprise WhatsApp broadcasting, chatbot management, and call services.</li>
-                                <li>Built backend APIs in <strong>Go</strong> and <strong>Node.js (TypeScript)</strong> with Express and NestJS to power web apps and external integrations.</li>
-                                <li>Integrated <strong>WhatsApp Business & Meta APIs</strong> for message template creation, broadcast messaging, and voice call delivery.</li>
-                                <li>Built real-time call center apps with <strong>WebRTC & Socket.IO</strong>. Added queueing and routing logic to distribute live calls to available agents.</li>
-                                <li>Designed backend flows for high-throughput messaging and call workloads with concurrency control and failure recovery.</li>
-                                <li>Helped define a shared service boilerplate for logging, error handling, configuration, and observability. This cut setup time for new services by <strong>~30%</strong>.</li>
-                                <li>Reviewed PRs, pair-programmed, and mentored junior engineers to raise code quality and team velocity.</li>
-                                <li>Worked with product and operations teams to ship communication platforms for enterprise and telco clients.</li>
-                            </ul>
-                            <div class="experience__tags">
-                                <span>Go</span><span>Node.js</span><span>TypeScript</span><span>Next.js</span><span>NestJS</span><span>WebRTC</span><span>Socket.IO</span><span>Meta
-                                    APIs</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="experience__item animate-in">
-                    <div class="experience__marker">
-                        <div class="experience__dot"></div>
-                        <div class="experience__line"></div>
-                    </div>
-                    <div class="experience__card">
-                        <div class="experience__header">
-                            <div>
-                                <h3 class="experience__company"><a href="https://www.ajaib.co.id" target="_blank"
-                                        rel="noopener noreferrer" class="experience__company-link">Ajaib</a></h3>
-                                <p class="experience__role">Software Engineer, Backend</p>
-                            </div>
-                            <span class="experience__date">Apr 2022 – Dec 2022</span>
-                        </div>
-                        <div class="experience__details">
-                            <p class="experience__summary">Part of the onboarding and platform team, handling
-                                authentication, user KYC flows, promo systems, and third-party integrations in a
-                                regulated fintech environment.</p>
-                            <ul class="experience__list">
-                                <li>Maintained and updated core authentication and KYC services for high-volume onboarding flows on Indonesia's leading investment app.</li>
-                                <li>Migrated backend services from <strong>Django to Java Spring Boot</strong> to improve performance and maintainability.</li>
-                                <li>Added application metrics and monitoring with <strong>New Relic</strong>. This cut incident response time by <strong>~30%</strong>.</li>
-                                <li>Added load testing with <strong>k6</strong> to find bottlenecks under peak traffic and improve reliability.</li>
-                                <li>Integrated <strong>Sendbird</strong> chat to support in-app communication across the platform.</li>
-                            </ul>
-                            <div class="experience__tags">
-                                <span>Java</span><span>Spring Boot</span><span>Django</span><span>k6</span><span>New
-                                    Relic</span><span>Sendbird</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="experience__item animate-in">
-                    <div class="experience__marker">
-                        <div class="experience__dot"></div>
-                        <div class="experience__line"></div>
-                    </div>
-                    <div class="experience__card">
-                        <div class="experience__header">
-                            <div>
-                                <h3 class="experience__company"><a href="https://www.halodoc.com" target="_blank"
-                                        rel="noopener noreferrer" class="experience__company-link">Halodoc</a></h3>
-                                <p class="experience__role">Software Engineer, Backend</p>
-                            </div>
-                            <span class="experience__date">Mar 2020 – Apr 2022</span>
-                        </div>
-                        <div class="experience__details">
-                            <p class="experience__summary">Part of the B2B squad. Built internal web applications for Indonesia's leading health-tech platform.</p>
-                            <ul class="experience__list">
-                                <li>Led the migration of legacy Laravel MVC apps to <strong>Go and Node.js backends with React frontends</strong>.</li>
-                                <li>Built B2B web applications for enterprise clients to speed up internal operations.</li>
-                                <li>Built and maintained RESTful APIs in <strong>Node.js and Go</strong> with access control for internal platforms.</li>
-                                <li>Built ReactJS web applications with reusable components for faster delivery across multiple B2B clients.</li>
-                                <li>Researched new backend and frontend tools and contributed to long-term stack planning and architecture decisions.</li>
-                            </ul>
-                            <div class="experience__tags">
-                                <span>Go</span><span>Node.js</span><span>React</span><span>Laravel</span><span>Health-tech</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="experience__item animate-in">
-                    <div class="experience__marker">
-                        <div class="experience__dot"></div>
-                    </div>
-                    <div class="experience__card">
-                        <div class="experience__header">
-                            <div>
-                                <h3 class="experience__company"><a href="https://thefusion.co.id" target="_blank"
-                                        rel="noopener noreferrer" class="experience__company-link">PT Inovatif Digital
-                                        Solusindo</a></h3>
-                                <p class="experience__role">Backend Developer</p>
-                            </div>
-                            <span class="experience__date">Apr 2019 – Aug 2019</span>
-                        </div>
-                        <div class="experience__details">
-                            <p class="experience__summary">Delivered 3 end-to-end client projects within a software
-                                house, owning backend development from requirements to production.</p>
-                            <ul class="experience__list">
-                                <li>Designed RESTful APIs using <strong>Laravel & MySQL</strong> for Android
-                                    applications and built custom CMS platforms</li>
-                                <li>Developed the backend architecture and CMS for <strong><a
-                                            href="https://thefusion.co.id" target="_blank" rel="noopener noreferrer"
-                                            style="color: var(--accent-secondary); text-decoration: underline;">The
-                                            Fusion</a></strong>, a key client project</li>
-                            </ul>
-                            <div class="experience__tags">
-                                <span>Laravel</span><span>MySQL</span><span>jQuery</span><span>Bootstrap</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="portfolio section" id="portfolio">
-        <div class="container">
-            <div class="section__header animate-in">
-                <span class="section__label">04 / Portfolio</span>
-                <h2 class="section__title">Featured<br>Projects</h2>
-            </div>
-            <div class="portfolio__grid">
-
-                <div class="portfolio__card portfolio__card--featured animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Freelance</div>
-                        <h3 class="portfolio__card-title">The Luxe Week</h3>
-                        <p class="portfolio__card-description">
-                            Migrated a travel company off legacy Strapi onto a proper Node.js + Next.js stack.
-                            Set up Stripe installment payments, Apple Pay, Google Pay, multi-currency support,
-                            and built an AI chatbot in Python that plugs into CloseCRM.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Node.js</span><span>Next.js</span><span>PostgreSQL</span><span>Python
-                                (Chatbot)</span><span>Stripe</span><span>AWS</span><span>AI Chatbot</span>
-                        </div>
-                        <a href="https://www.theluxeweek.com" target="_blank" rel="noopener noreferrer"
-                            class="portfolio__card-link" aria-label="Visit The Luxe Week site (opens in new tab)">
-                            Visit Site
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <line x1="7" y1="17" x2="17" y2="7" />
-                                <polyline points="7 7 17 7 17 17" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Full-time</div>
-                        <h3 class="portfolio__card-title">1Engage</h3>
-                        <p class="portfolio__card-description">
-                            Built the entire platform from scratch: WhatsApp broadcasting, chatbot management,
-                            and a real-time call center with WebRTC, delivered under the Sinarmas Group.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Go</span><span>Node.js</span><span>Next.js</span><span>WebRTC</span><span>Meta
-                                APIs</span>
-                        </div>
-                        <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer"
-                            class="portfolio__card-link" aria-label="Visit 1Engage site (opens in new tab)">
-                            Visit Site
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <line x1="7" y1="17" x2="17" y2="7" />
-                                <polyline points="7 7 17 7 17 17" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Freelance</div>
-                        <h3 class="portfolio__card-title">Niosoapp</h3>
-                        <p class="portfolio__card-description">
-                            Built the backend for a ride-hailing super app targeting the African market (a Gojek-style platform). Covered
-                            rides, food delivery, real-time driver tracking, and in-app chat across 4 different app
-                            types.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Node.js</span><span>Socket.IO</span><span>Redis</span><span>MySQL</span>
-                        </div>
-                        <a href="https://niosoapp.com" target="_blank" rel="noopener noreferrer"
-                            class="portfolio__card-link" aria-label="Visit Niosoapp site (opens in new tab)">
-                            Visit Site
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <line x1="7" y1="17" x2="17" y2="7" />
-                                <polyline points="7 7 17 7 17 17" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Freelance</div>
-                        <h3 class="portfolio__card-title">Splitoff</h3>
-                        <p class="portfolio__card-description">
-                            Developed the backend for a fashion e-commerce mobile application available on
-                            both Google Play Store and Apple App Store.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Node.js</span><span>PostgreSQL</span>
-                        </div>
-                        <div class="portfolio__card-stores">
-                            <a href="https://play.google.com/store/apps/details?id=id.splitoff.mobile.splitoff&hl=en"
-                                target="_blank" rel="noopener noreferrer" class="portfolio__card-link">
-                                Play Store
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <line x1="7" y1="17" x2="17" y2="7" />
-                                    <polyline points="7 7 17 7 17 17" />
-                                </svg>
-                            </a>
-                            <a href="https://apps.apple.com/id/app/splitoff/id6743959010" target="_blank"
-                                rel="noopener noreferrer" class="portfolio__card-link">
-                                App Store
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <line x1="7" y1="17" x2="17" y2="7" />
-                                    <polyline points="7 7 17 7 17 17" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Freelance</div>
-                        <h3 class="portfolio__card-title">Socialbread</h3>
-                        <p class="portfolio__card-description">
-                            Web and mobile platform that connects small businesses with influencers
-                            for marketing campaigns. Handled both the backend APIs and deployment.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Node.js</span><span>Go</span><span>PostgreSQL</span><span>Redis</span><span>K8s</span>
-                        </div>
-                        <a href="https://socialbread.id" target="_blank" rel="noopener noreferrer"
-                            class="portfolio__card-link" aria-label="Visit Socialbread site (opens in new tab)">
-                            Visit Site
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <line x1="7" y1="17" x2="17" y2="7" />
-                                <polyline points="7 7 17 7 17 17" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Freelance</div>
-                        <h3 class="portfolio__card-title">Blanjaseru</h3>
-                        <p class="portfolio__card-description">
-                            Developed a full-featured e-commerce platform with an open API for B2B product data access,
-                            inventory management, and Doku payment gateway integration.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>React</span><span>Node.js</span><span>MySQL</span><span>Redis</span><span>Doku</span>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Freelance</div>
-                        <h3 class="portfolio__card-title">Edodon</h3>
-                        <p class="portfolio__card-description">
-                            Created a reading platform for e-books and e-stories (similar to Wattpad) with real-time
-                            community chat, connecting readers and writers across cities.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Node.js</span><span>AngularJS</span><span>React</span><span>MySQL</span>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card portfolio__card--featured animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge badge--highlight">Freelance · AI</div>
-                        <h3 class="portfolio__card-title">Optics POS System</h3>
-                        <p class="portfolio__card-description">
-                            A POS system made specifically for optical shops. It handles prescriptions, frame inventory,
-                            customer records, and sales. I also plugged in an <strong>AI chatbot</strong> so staff can
-                            quickly
-                            look up products, check prescriptions, and answer common questions without leaving the
-                            register.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Node.js</span><span>PostgreSQL</span><span>AI Chatbot</span><span>EJS</span><span>REST
-                                API</span>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Full-time · GoTo</div>
-                        <h3 class="portfolio__card-title">GoPay Insurance Platform</h3>
-                        <p class="portfolio__card-description">
-                            Core backend work for GoPay's insurance products. Built customer segmentation,
-                            eligibility checks, and integrations with providers like OONA.
-                            This serves millions of active GoPay users.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Go</span><span>Microservices</span><span>System Design</span><span>API
-                                Integration</span>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Full-time</div>
-                        <h3 class="portfolio__card-title">Noice Audio Platform</h3>
-                        <p class="portfolio__card-description">
-                            Helped scale the backend for Indonesia's audio platform. Built custom KrakenD plugins,
-                            a push notification service handling ~10K/hour, and reworked the whole
-                            in-app purchase subscription flow.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Go</span><span>NestJS</span><span>Redis</span><span>KrakenD</span><span>Firebase</span>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Full-time</div>
-                        <h3 class="portfolio__card-title">Halodoc B2B Platform</h3>
-                        <p class="portfolio__card-description">
-                            Rebuilt legacy Laravel monolith applications into Go/Node.js microservices
-                            with React frontends, serving Halodoc's B2B enterprise clients.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Go</span><span>Node.js</span><span>React</span><span>Laravel</span><span>Health-tech</span>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Full-time</div>
-                        <h3 class="portfolio__card-title">Ajaib Onboarding & Auth</h3>
-                        <p class="portfolio__card-description">
-                            Worked on authentication, KYC, and onboarding for Indonesia's top investment app.
-                            Migrated the backend from Django to Java Spring Boot and added Sendbird chat.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Java</span><span>Spring Boot</span><span>k6</span><span>New
-                                Relic</span><span>Sendbird</span>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="portfolio__card animate-in">
-                    <div class="portfolio__card-content">
-                        <div class="portfolio__card-badge">Thesis · Academic</div>
-                        <h3 class="portfolio__card-title">Research Management System</h3>
-                        <p class="portfolio__card-description">
-                            My thesis project. Built an internal web app for Universitas Tarumanagara
-                            to help manage research publications and admin tasks for faculty and students.
-                        </p>
-                        <div class="portfolio__card-tags">
-                            <span>Node.js</span><span>Express.js</span><span>PostgreSQL</span><span>jQuery</span>
-                        </div>
-                        <div class="portfolio__card-stores">
-                            <a href="https://github.com/ericanthonywu/skripsi-untar" target="_blank"
-                                rel="noopener noreferrer" class="portfolio__card-link">
-                                GitHub
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <line x1="7" y1="17" x2="17" y2="7" />
-                                    <polyline points="7 7 17 7 17 17" />
-                                </svg>
-                            </a>
-                            <a href="https://journal.untar.ac.id/index.php/jiksi/article/view/31564" target="_blank"
-                                rel="noopener noreferrer" class="portfolio__card-link">
-                                Published Paper
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <line x1="7" y1="17" x2="17" y2="7" />
-                                    <polyline points="7 7 17 7 17 17" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="education section" id="education">
-        <div class="container">
-            <div class="section__header animate-in">
-                <span class="section__label">05 / Education</span>
-                <h2 class="section__title">Academic<br>Background</h2>
-            </div>
-            <div class="education__grid">
-                <div class="education__card animate-in">
-                    <div class="education__icon" aria-hidden="true">
-                        <!-- Graduation cap icon -->
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-                        </svg>
-                    </div>
-                    <h3>Universitas Tarumanagara</h3>
-                    <p class="education__degree">Bachelor of Information Systems</p>
-                    <span class="education__year">2020 – 2024</span>
-                </div>
-                <div class="education__card animate-in">
-                    <div class="education__icon" aria-hidden="true">
-                        <!-- Laptop / coding school icon -->
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                            <line x1="8" y1="21" x2="16" y2="21"/>
-                            <line x1="12" y1="17" x2="12" y2="21"/>
-                        </svg>
-                    </div>
-                    <h3>Purwadhika Startup &amp; Coding School</h3>
-                    <p class="education__degree">Graduate Certificate - Fullstack Web Development (MERN)</p>
-                    <span class="education__year">Jun 2019 – Dec 2019</span>
-                </div>
-                <div class="education__card animate-in">
-                    <div class="education__icon" aria-hidden="true">
-                        <!-- Book / school icon -->
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
-                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
-                        </svg>
-                    </div>
-                    <h3>SMK Immanuel</h3>
-                    <p class="education__degree">Vocational High School</p>
-                    <span class="education__year">2016 – 2019</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <section class="contact section" id="contact">
-        <div class="container">
-            <div class="section__header section__header--with-lottie animate-in">
-                <div class="section__header-text">
-                    <span class="section__label">06 / Contact</span>
-                    <h2 class="section__title">Start a<br>Conversation</h2>
-                </div>
-                <div class="section__header-lottie contact__header-lottie">
-                    <lottie-player src="animations/contact-envelope.json"
-                        background="transparent" speed="0.6" style="width: 120px; height: 120px;" loop
-                        autoplay></lottie-player>
-                </div>
-            </div>
-            <div class="contact__wrapper">
-                <div class="contact__info animate-in">
-                    <p class="contact__description">
-                        I'm always eager to discuss <strong>software architecture</strong> and <strong>engineering
-                            challenges</strong>.
-                        Whether you want to talk about backend systems, modernizing infrastructure, or
-                        exploring new ideas, let's connect.
-                    </p>
-                    <div class="contact__details">
-                        <a href="mailto:ericanthonywu89@gmail.com" class="contact__detail-item">
-                            <div class="contact__detail-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <path
-                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                                    <polyline points="22,6 12,13 2,6" />
-                                </svg>
-                            </div>
-                            <div>
-                                <span class="contact__detail-label">Email</span>
-                                <span class="contact__detail-value">ericanthonywu89@gmail.com</span>
-                            </div>
-                        </a>
-                        <a href="https://www.linkedin.com/in/ericanthonywu/" target="_blank" rel="noopener noreferrer"
-                            class="contact__detail-item">
-                            <div class="contact__detail-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <path
-                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                                    <rect x="2" y="9" width="4" height="12" />
-                                    <circle cx="4" cy="4" r="2" />
-                                </svg>
-                            </div>
-                            <div>
-                                <span class="contact__detail-label">LinkedIn</span>
-                                <span class="contact__detail-value">ericanthonywu</span>
-                            </div>
-                        </a>
-                        <a href="https://github.com/ericanthonywu" target="_blank" rel="noopener noreferrer"
-                            class="contact__detail-item">
-                            <div class="contact__detail-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2">
-                                    <path
-                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                                </svg>
-                            </div>
-                            <div>
-                                <span class="contact__detail-label">GitHub</span>
-                                <span class="contact__detail-value">ericanthonywu</span>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="contact__availability">
-                        <span class="contact__availability-dot"></span>
-                        Based in Jakarta, always open to technical discussions &amp; interesting projects
-                    </div>
-                </div>
-                <form class="contact__form animate-in" id="contactForm">
-                    <input type="hidden" name="subject" value="New inquiry from portfolio website">
-                    <input type="hidden" name="from_name" value="Portfolio Contact Form">
-                    <input type="checkbox" name="botcheck" style="display: none;">
-                    <div class="form__group">
-                        <label for="name" class="form__label">Full Name</label>
-                        <input type="text" id="name" name="name" class="form__input" placeholder="Your Name" autocomplete="name" required>
-                    </div>
-                    <div class="form__group">
-                        <label for="email" class="form__label">Email Address</label>
-                        <input type="email" id="email" name="email" class="form__input" placeholder="email@example.com"
-                            autocomplete="email" required>
-                    </div>
-                    <div class="form__group">
-                        <label for="subject" class="form__label">Subject</label>
-                        <select id="subject" name="inquiry_type" class="form__input form__select" autocomplete="off" required>
-                            <option value="" disabled selected>What can I help you with?</option>
-                            <option value="Technical Discussion">Technical Discussion</option>
-                            <option value="Architecture Consultation">Architecture Consultation</option>
-                            <option value="Networking">Networking</option>
-                            <option value="Other">Other</option>
-                        </select>
-                    </div>
-                    <div class="form__group">
-                        <label for="message" class="form__label">Message</label>
-                        <textarea id="message" name="message" class="form__input form__textarea"
-                            placeholder="Tell me about your project or opportunity..." rows="5" autocomplete="off" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn--primary btn--large btn--full" id="submitBtn">
-                        <span class="btn__text">Send Message</span>
-                        <span class="btn__loading" style="display:none;">
-                            <svg class="spinner" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2">
-                                <path
-                                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
-                            </svg>
-                            Sending...
-                        </span>
-                        <span class="btn__success" style="display:none;">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <polyline points="20 6 9 17 4 12" />
-                            </svg>
-                            Sent
-                        </span>
-                    </button>
-                    <div class="form__status" id="formStatus"></div>
-                </form>
-            </div>
-        </div>
-    </section>
-    </main>
-
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__content animate-in">
-                <div class="footer__left">
-                    <a href="#hero" class="nav__logo">
-                        <span class="nav__logo-bracket">&lt;</span>EA<span class="nav__logo-bracket"> /&gt;</span>
+          <div class="timeline">
+            <article class="role-entry role-entry--current">
+              <div class="role-entry__head">
+                <div>
+                  <h3 class="role-entry__company">
+                    <a href="https://www.gotocompany.com" target="_blank" rel="noopener noreferrer">
+                      <span>GoTo Financial (GoPay)</span>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
                     </a>
-                    <p>Backend engineering, distributed systems, and AI workflows.</p>
-                    <p style="margin-top: 8px; font-size: 13px;">
-                        <span style="color: #94a3b8;">Looking to build a product from 0 or hire a Technical Partner?</span><br>
-                        <a href="https://ericanthonywu.github.io/" target="_blank" rel="noopener noreferrer" style="color: #60a5fa; text-decoration: underline; font-weight: 600;">View Client Services &rarr;</a>
-                    </p>
+                  </h3>
+                  <p class="role-entry__title">Software Engineer, Backend</p>
                 </div>
-                <div class="footer__right">
-                    <p>&copy; 2026 Eric Anthony. All rights reserved.</p>
+                <span class="role-entry__period">Apr 2025 to Present</span>
+              </div>
+              <p class="role-entry__summary">Backend engineer on the GoPay Insurance team building core services for digital insurance products and recurring user flows.</p>
+              <ul class="role-entry__bullets">
+                <li>Built and maintained core backend services covering customer acquisition, policy lifecycle, and recurring subscriptions.</li>
+                <li>Delivered multiple insurance products end-to-end with product, operations, and external insurers with <strong>zero critical launch incidents</strong>.</li>
+                <li>Optimized homepage backend services within the <strong>Server-Driven UI (SDUI)</strong> architecture and cut API latency by <strong>~30%</strong>.</li>
+                <li>Designed eligibility and policy issuance APIs integrated with customer segmentation. This lifted insurance conversion by <strong>~15 to 20%</strong>.</li>
+                <li>Automated payment reconciliation workflows and monitoring alerts to resolve policy state inconsistencies.</li>
+                <li>Standardized recurring subscription rules and authored cross-team RFCs and ADRs. This cut onboarding time for new engineers by <strong>~25%</strong>.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">Microservices</span>
+                <span class="tech-tag">SDUI</span>
+                <span class="tech-tag">System Design</span>
+                <span class="tech-tag">RFC / ADR</span>
+                <span class="tech-tag">Fintech</span>
+              </div>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-entry__head">
+                <div>
+                  <h3 class="role-entry__company">
+                    <a href="https://www.noice.id" target="_blank" rel="noopener noreferrer">
+                      <span>Noice</span>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </a>
+                  </h3>
+                  <p class="role-entry__title">Senior Software Engineer, Backend</p>
                 </div>
-            </div>
+                <span class="role-entry__period">Jan 2025 to Apr 2025</span>
+              </div>
+              <p class="role-entry__summary">Maintained and scaled production microservices for Indonesia's multi-vertical audio streaming platform.</p>
+              <ul class="role-entry__bullets">
+                <li>Cut Redis infrastructure costs by <strong>~80%</strong> through data structure redesign, eviction policies, and key TTL tuning.</li>
+                <li>Built custom <strong>KrakenD API Gateway</strong> plugins in Go and reworked the Android in-app purchase subscription backend with Pub/Sub reconciliation pipelines.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">NestJS</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">KrakenD</span>
+                <span class="tech-tag">Google Cloud Pub/Sub</span>
+              </div>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-entry__head">
+                <div>
+                  <h3 class="role-entry__company">
+                    <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer">
+                      <span>1Engage (Sinarmas Group)</span>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </a>
+                  </h3>
+                  <p class="role-entry__title">Senior Software Engineer, Fullstack</p>
+                </div>
+                <span class="role-entry__period">Jan 2023 to Dec 2024</span>
+              </div>
+              <p class="role-entry__summary">Telecommunication SaaS under Sinarmas Group delivering WhatsApp broadcasting, chatbot management, customer data platform (CDP), and browser voice calling.</p>
+              <ul class="role-entry__bullets">
+                <li>Built the 1Engage web application from scratch in <strong>Next.js</strong> and backend services in <strong>Go</strong> and <strong>Node.js (TypeScript / NestJS)</strong>.</li>
+                <li>Integrated <strong>WhatsApp Business and Meta APIs</strong> for template lifecycle, queued broadcast delivery, and voice calls.</li>
+                <li>Engineered real-time browser contact center audio and live agent queue routing with <strong>WebRTC and Socket.IO</strong>.</li>
+                <li>Defined a shared service template for logging, configuration, and observability that cut new service setup time by <strong>~30%</strong>, and mentored junior engineers.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">NestJS</span>
+                <span class="tech-tag">WebRTC</span>
+                <span class="tech-tag">Socket.IO</span>
+                <span class="tech-tag">Meta APIs</span>
+              </div>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-entry__head">
+                <div>
+                  <h3 class="role-entry__company">
+                    <a href="https://www.ajaib.co.id" target="_blank" rel="noopener noreferrer">
+                      <span>Ajaib</span>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </a>
+                  </h3>
+                  <p class="role-entry__title">Software Engineer, Backend</p>
+                </div>
+                <span class="role-entry__period">Apr 2022 to Dec 2022</span>
+              </div>
+              <p class="role-entry__summary">Onboarding and platform backend engineer handling authentication, KYC verification, promos, and third-party services in a regulated investment platform.</p>
+              <ul class="role-entry__bullets">
+                <li>Maintained high-volume authentication and KYC onboarding services and migrated backend modules from <strong>Django to Java Spring Boot</strong>.</li>
+                <li>Added <strong>New Relic</strong> telemetry that reduced incident response time by <strong>~30%</strong>, ran peak-load tests with <strong>k6</strong>, and integrated <strong>Sendbird</strong> chat.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">Python (Django)</span>
+                <span class="tech-tag">k6</span>
+                <span class="tech-tag">New Relic</span>
+                <span class="tech-tag">Sendbird</span>
+              </div>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-entry__head">
+                <div>
+                  <h3 class="role-entry__company">
+                    <a href="https://www.halodoc.com" target="_blank" rel="noopener noreferrer">
+                      <span>Halodoc</span>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </a>
+                  </h3>
+                  <p class="role-entry__title">Software Engineer, Backend</p>
+                </div>
+                <span class="role-entry__period">Mar 2020 to Apr 2022</span>
+              </div>
+              <p class="role-entry__summary">B2B squad engineer building enterprise healthcare administration portals and internal platforms.</p>
+              <ul class="role-entry__bullets">
+                <li>Led migration of legacy Laravel MVC applications to <strong>Go and Node.js</strong> REST APIs paired with reusable <strong>React</strong> frontends across corporate B2B clients.</li>
+                <li>Implemented role-based access control and evaluated new backend and frontend tools for long-term squad architecture.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">Health-Tech</span>
+              </div>
+            </article>
+
+            <article class="role-entry">
+              <div class="role-entry__head">
+                <div>
+                  <h3 class="role-entry__company">
+                    <a href="https://thefusion.co.id" target="_blank" rel="noopener noreferrer">
+                      <span>PT Inovatif Digital Solusindo</span>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                    </a>
+                  </h3>
+                  <p class="role-entry__title">Backend Developer</p>
+                </div>
+                <span class="role-entry__period">Apr 2019 to Aug 2019</span>
+              </div>
+              <p class="role-entry__summary">Delivered three end-to-end client backends and custom CMS platforms from requirements to production release.</p>
+              <ul class="role-entry__bullets">
+                <li>Built RESTful APIs in <strong>Laravel and MySQL</strong> for Android apps and delivered the backend and CMS for The Fusion.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">REST API</span>
+              </div>
+            </article>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <script src="vendor/gsap.min.js"></script>
-    <script src="vendor/ScrollTrigger.min.js"></script>
-    <script src="vendor/SplitText.min.js"></script>
-    <script src="vendor/ScrambleTextPlugin.min.js"></script>
-    <script src="script.min.js"></script>
+    <section class="section section--alt" id="stack" aria-labelledby="stack-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">03 / Technical Stack</span>
+          <h2 class="section-title" id="stack-heading">Languages, Infrastructure &amp; AI Tooling</h2>
+          <p class="section-lead">
+            Production technologies used across high-concurrency backends, payment checkouts, real-time communication, and automated AI assistants.
+          </p>
+        </div>
 
+        <div class="spec-matrix">
+          <div class="spec-row">
+            <div>
+              <h3 class="spec-row__domain">Languages</h3>
+              <span class="spec-row__note">Primary service &amp; scripting languages</span>
+            </div>
+            <div class="spec-row__items">
+              <span class="spec-chip spec-chip--core">Go</span>
+              <span class="spec-chip spec-chip--core">TypeScript</span>
+              <span class="spec-chip spec-chip--core">Python</span>
+              <span class="spec-chip">JavaScript</span>
+              <span class="spec-chip">Java</span>
+              <span class="spec-chip">SQL</span>
+            </div>
+          </div>
 
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
+          <div class="spec-row">
+            <div>
+              <h3 class="spec-row__domain">AI &amp; Workflow Automation</h3>
+              <span class="spec-row__note">Applied LLM pipelines &amp; business sync</span>
+            </div>
+            <div class="spec-row__items">
+              <span class="spec-chip spec-chip--core">LLM API Orchestration</span>
+              <span class="spec-chip spec-chip--core">24/7 Lead &amp; Support Assistants</span>
+              <span class="spec-chip">Catalog &amp; Prescription Lookup</span>
+              <span class="spec-chip">CloseCRM &amp; Webhook Sync</span>
+              <span class="spec-chip">WhatsApp Chatbot Flows</span>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <div>
+              <h3 class="spec-row__domain">Frameworks &amp; Runtimes</h3>
+              <span class="spec-row__note">Backend APIs, web apps &amp; mobile</span>
+            </div>
+            <div class="spec-row__items">
+              <span class="spec-chip spec-chip--core">Node.js</span>
+              <span class="spec-chip spec-chip--core">NestJS</span>
+              <span class="spec-chip">Express</span>
+              <span class="spec-chip">Spring Boot</span>
+              <span class="spec-chip">Next.js</span>
+              <span class="spec-chip">React</span>
+              <span class="spec-chip">React Native</span>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <div>
+              <h3 class="spec-row__domain">Data Stores &amp; Messaging</h3>
+              <span class="spec-row__note">Persistence, caching &amp; event brokers</span>
+            </div>
+            <div class="spec-row__items">
+              <span class="spec-chip spec-chip--core">PostgreSQL</span>
+              <span class="spec-chip spec-chip--core">Redis</span>
+              <span class="spec-chip">Kafka</span>
+              <span class="spec-chip">RabbitMQ</span>
+              <span class="spec-chip">Google Cloud Pub/Sub</span>
+              <span class="spec-chip">MongoDB</span>
+              <span class="spec-chip">ElasticSearch</span>
+              <span class="spec-chip">MySQL</span>
+            </div>
+          </div>
+
+          <div class="spec-row">
+            <div>
+              <h3 class="spec-row__domain">Cloud, Real-Time &amp; Reliability</h3>
+              <span class="spec-row__note">Deployment, gateways &amp; observability</span>
+            </div>
+            <div class="spec-row__items">
+              <span class="spec-chip">AWS</span>
+              <span class="spec-chip">Google Cloud</span>
+              <span class="spec-chip">Kubernetes</span>
+              <span class="spec-chip">Docker</span>
+              <span class="spec-chip">KrakenD API Gateway</span>
+              <span class="spec-chip">WebRTC &amp; Socket.IO</span>
+              <span class="spec-chip">Stripe &amp; Doku</span>
+              <span class="spec-chip">New Relic</span>
+              <span class="spec-chip">k6 Load Testing</span>
+              <span class="spec-chip">CI/CD Pipelines</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">04 / Shipped Systems</span>
+          <h2 class="section-title" id="projects-heading">Engineering Project Index</h2>
+          <p class="section-lead">
+            Filter all 13 commercial platforms, internal enterprise systems, and published research builds by category or technology.
+          </p>
+        </div>
+
+        <div class="project-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Systems (13)</button>
+            <button type="button" class="filter-btn" data-filter="inhouse" aria-pressed="false">In-House Scale (5)</button>
+            <button type="button" class="filter-btn" data-filter="client" aria-pressed="false">Client Builds (7)</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Academic (3)</button>
+          </div>
+
+          <div class="search-box">
+            <label for="projectSearch" class="search-box__label">Filter by stack or keyword</label>
+            <input type="search" id="projectSearch" class="search-box__input" placeholder="Go, Stripe, WebRTC, Python..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-item project-item--flagship" data-categories="client ai">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Technical Partner · AI &amp; Payments</span>
+                <span class="project-item__year">2023-2024</span>
+              </div>
+              <h3 class="project-item__title">The Luxe Week Booking &amp; 24/7 AI Assistant</h3>
+              <p class="project-item__desc">
+                Migrated a global travel company off legacy Strapi onto Node.js, Next.js, and PostgreSQL on AWS. Integrated Stripe installment payments in USD, EUR, and GBP with Apple Pay and Google Pay, plus a Python AI lead assistant connected to CloseCRM.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Stripe</span>
+                <span class="tech-tag">AWS</span>
+                <span class="tech-tag">CloseCRM</span>
+              </div>
+              <div class="project-item__links">
+                <a href="#architecture" class="project-link" data-open-tab="tab-luxeweek">Inspect Blueprint</a>
+                <a href="https://www.theluxeweek.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>Visit theluxeweek.com</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="inhouse">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">In-House · GoTo Financial</span>
+                <span class="project-item__year">2025-Present</span>
+              </div>
+              <h3 class="project-item__title">GoPay Digital Insurance Platform</h3>
+              <p class="project-item__desc">
+                Core Go microservices for GoPay digital insurance products. Covers SDUI homepage optimization, customer segmentation, eligibility checks, recurring subscriptions, and OONA insurer integrations.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">Microservices</span>
+                <span class="tech-tag">SDUI</span>
+                <span class="tech-tag">System Design</span>
+              </div>
+              <div class="project-item__links">
+                <a href="#architecture" class="project-link" data-open-tab="tab-gopay">Inspect Blueprint</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="inhouse">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">In-House · Sinarmas Group</span>
+                <span class="project-item__year">2023-2024</span>
+              </div>
+              <h3 class="project-item__title">1Engage Omnichannel &amp; WebRTC SaaS</h3>
+              <p class="project-item__desc">
+                Built the multi-tenant SaaS platform from scratch: verified WhatsApp broadcasting, chatbot management, CDP, and browser voice contact center with WebRTC and Socket.IO.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">WebRTC</span>
+                <span class="tech-tag">Meta APIs</span>
+              </div>
+              <div class="project-item__links">
+                <a href="#architecture" class="project-link" data-open-tab="tab-1engage">Inspect Blueprint</a>
+                <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>Visit 1engage.ai</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="client ai">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Client Build · Retail &amp; AI</span>
+                <span class="project-item__year">2024</span>
+              </div>
+              <h3 class="project-item__title">Optics POS &amp; AI Prescription Lookup</h3>
+              <p class="project-item__desc">
+                Retail point-of-sale system for optical clinics covering prescriptions, lens and frame inventory, sales receipts, and an embedded AI assistant for fast counter lookups.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">AI Assistant</span>
+                <span class="tech-tag">EJS</span>
+                <span class="tech-tag">REST API</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="inhouse">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">In-House · Audio Streaming</span>
+                <span class="project-item__year">2025</span>
+              </div>
+              <h3 class="project-item__title">Noice Audio Platform Backend</h3>
+              <p class="project-item__desc">
+                Cut Redis spend by ~80%, built Go KrakenD API Gateway plugins, ran a ~10K/hour push notification service, and redesigned Android IAP subscription reconciliation.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">NestJS</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">KrakenD</span>
+                <span class="tech-tag">Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="client">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Client Build · Mobility</span>
+                <span class="project-item__year">Freelance</span>
+              </div>
+              <h3 class="project-item__title">Niosoapp Ride-Hailing Super App</h3>
+              <p class="project-item__desc">
+                Backend architecture for an African ride-hailing and food-delivery platform spanning four mobile app types with live GPS driver tracking and real-time in-app chat.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Socket.IO</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+              <div class="project-item__links">
+                <a href="https://niosoapp.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>Visit niosoapp.com</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="client">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Client Build · Mobile Retail</span>
+                <span class="project-item__year">iOS &amp; Android</span>
+              </div>
+              <h3 class="project-item__title">Splitoff Fashion Commerce Backend</h3>
+              <p class="project-item__desc">
+                Engineered the backend APIs, catalog management, and checkout workflows powering the Splitoff mobile shopping applications on Google Play and the App Store.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+              <div class="project-item__links">
+                <a href="https://play.google.com/store/apps/details?id=id.splitoff.mobile.splitoff&amp;hl=en" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>Google Play</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://apps.apple.com/id/app/splitoff/id6743959010" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>App Store</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="client">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Client Build · Creator Economy</span>
+                <span class="project-item__year">Freelance</span>
+              </div>
+              <h3 class="project-item__title">Socialbread Creator Marketplace</h3>
+              <p class="project-item__desc">
+                Backend APIs, campaign workflows, and Kubernetes deployment for a web and mobile marketplace connecting small businesses with creators.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">Kubernetes</span>
+              </div>
+              <div class="project-item__links">
+                <a href="https://socialbread.id" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>Visit socialbread.id</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="inhouse">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">In-House · Health-Tech</span>
+                <span class="project-item__year">2020-2022</span>
+              </div>
+              <h3 class="project-item__title">Halodoc Corporate B2B Portals</h3>
+              <p class="project-item__desc">
+                Rebuilt legacy Laravel monoliths into Go and Node.js microservices with React frontends used by enterprise HR and healthcare operations teams.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Go</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Laravel</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="inhouse">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">In-House · Fintech</span>
+                <span class="project-item__year">2022</span>
+              </div>
+              <h3 class="project-item__title">Ajaib Onboarding &amp; KYC Services</h3>
+              <p class="project-item__desc">
+                Authentication and KYC services for Indonesia's investment app. Migrated modules from Django to Java Spring Boot with k6 load testing and Sendbird chat.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">k6</span>
+                <span class="tech-tag">New Relic</span>
+                <span class="tech-tag">Sendbird</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="client">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Client Build · B2B Commerce</span>
+                <span class="project-item__year">Freelance</span>
+              </div>
+              <h3 class="project-item__title">Blanjaseru E-Commerce &amp; Open API</h3>
+              <p class="project-item__desc">
+                Full-stack e-commerce platform providing an open B2B product catalog API, inventory management, and Doku payment gateway checkout integration.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">Doku</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="client">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Client Build · Publishing</span>
+                <span class="project-item__year">Freelance</span>
+              </div>
+              <h3 class="project-item__title">Edodon Digital Reading Platform</h3>
+              <p class="project-item__desc">
+                Serialized story and e-book web platform with real-time reader and writer community chat rooms.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">AngularJS</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item" data-categories="ai">
+            <div>
+              <div class="project-item__meta">
+                <span class="project-item__scope">Academic · Published Paper</span>
+                <span class="project-item__year">2024</span>
+              </div>
+              <h3 class="project-item__title">University Research Management System</h3>
+              <p class="project-item__desc">
+                Internal web application built for Universitas Tarumanagara to manage faculty and student research publications, accompanied by a peer-reviewed JIKSI journal paper.
+              </p>
+            </div>
+            <div class="project-item__footer">
+              <div class="tag-row">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+              <div class="project-item__links">
+                <a href="https://github.com/ericanthonywu/skripsi-untar" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>GitHub Repo</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+                <a href="https://journal.untar.ac.id/index.php/jiksi/article/view/31564" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <span>JIKSI Paper</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="projectEmptyState" role="status" hidden>
+          <h3 class="empty-state__title">No matching projects found</h3>
+          <p class="empty-state__desc" id="projectEmptyText">No shipped systems match your current filter.</p>
+          <button type="button" class="btn btn--secondary" id="resetProjectFilter">Reset Filter to All 13 Systems</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="education" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">05 / Education</span>
+          <h2 class="section-title" id="edu-heading">Academic Background</h2>
+        </div>
+
+        <div class="edu-strip">
+          <article class="edu-item">
+            <span class="edu-item__period">2020 to 2024</span>
+            <h3 class="edu-item__school">Universitas Tarumanagara</h3>
+            <p class="edu-item__degree">Bachelor of Information Systems</p>
+            <a href="https://journal.untar.ac.id/index.php/jiksi/article/view/31564" target="_blank" rel="noopener noreferrer" class="edu-item__paper">
+              <span>Read JIKSI Journal Publication</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </article>
+
+          <article class="edu-item">
+            <span class="edu-item__period">Jun 2019 to Dec 2019</span>
+            <h3 class="edu-item__school">Purwadhika Startup &amp; Coding School</h3>
+            <p class="edu-item__degree">Graduate Certificate, Fullstack Web Development (MERN)</p>
+          </article>
+
+          <article class="edu-item">
+            <span class="edu-item__period">2016 to 2019</span>
+            <h3 class="edu-item__school">SMK Immanuel</h3>
+            <p class="edu-item__degree">Vocational High School</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">06 / Contact</span>
+          <h2 class="section-title" id="contact-heading">Direct Engineering Contact</h2>
+          <p class="section-lead">
+            Reach out regarding senior backend or AI systems roles, international relocation opportunities, or system architecture discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="channel-list">
+              <div class="channel-row">
+                <div>
+                  <span class="channel-row__label">Email</span>
+                  <span class="channel-row__value">ericanthonywu89@gmail.com</span>
+                </div>
+                <div class="channel-row__actions">
+                  <button type="button" class="mini-btn" id="copyEmailBtn">Copy Email</button>
+                  <a href="mailto:ericanthonywu89@gmail.com" class="mini-btn">Open Mail</a>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <div>
+                  <span class="channel-row__label">LinkedIn</span>
+                  <span class="channel-row__value">linkedin.com/in/ericanthonywu</span>
+                </div>
+                <div class="channel-row__actions">
+                  <a href="https://www.linkedin.com/in/ericanthonywu/" target="_blank" rel="noopener noreferrer" class="mini-btn">
+                    <span>View Profile</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <div>
+                  <span class="channel-row__label">GitHub</span>
+                  <span class="channel-row__value">github.com/ericanthonywu</span>
+                </div>
+                <div class="channel-row__actions">
+                  <a href="https://github.com/ericanthonywu" target="_blank" rel="noopener noreferrer" class="mini-btn">
+                    <span>View Repos</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="consulting-callout">
+              <h3>Hiring for a Custom Product Build or System Rescue?</h3>
+              <p>Visit my client consulting site for fixed-milestone web applications, Stripe and QRIS payment integrations, and 24/7 AI assistants.</p>
+              <a href="https://ericanthonywu.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+                <span>Open Client Consulting Site</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <input type="hidden" name="from_name" value="Eric Anthony Engineering Portfolio">
+            <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off">
+
+            <div class="form-field">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your Name" autocomplete="name" aria-describedby="nameError" required>
+              <span class="field-error" id="nameError" role="alert" hidden></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="name@company.com" autocomplete="email" aria-describedby="emailError" required>
+              <span class="field-error" id="emailError" role="alert" hidden></span>
+            </div>
+
+            <div class="form-field">
+              <label for="topic" class="form-label">Inquiry Topic</label>
+              <select id="topic" name="inquiry_type" class="form-input" autocomplete="off" aria-describedby="topicError" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option value="Senior Engineering Role">Senior Engineering Role (Full-Time / Relocation)</option>
+                <option value="Architecture &amp; Technical Consulting">Architecture &amp; Technical Consulting</option>
+                <option value="Technical Discussion">Technical Discussion</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="field-error" id="topicError" role="alert" hidden></span>
+            </div>
+
+            <div class="form-field">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Share role details, system scope, or technical context..." rows="5" aria-describedby="messageError" required></textarea>
+              <span class="field-error" id="messageError" role="alert" hidden></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary" id="submitBtn" style="width: 100%;">Send Message</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Eric Anthony. Jakarta, Indonesia.</p>
+      <div class="footer__links">
+        <a href="https://ericanthonywu.github.io/" target="_blank" rel="noopener noreferrer" class="footer__link">Client Services</a>
+        <a href="https://github.com/ericanthonywu" target="_blank" rel="noopener noreferrer" class="footer__link">GitHub</a>
+        <a href="https://www.linkedin.com/in/ericanthonywu/" target="_blank" rel="noopener noreferrer" class="footer__link">LinkedIn</a>
+        <a href="#top" class="footer__link">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
         "@type": "Person",
+        "@id": "https://ericanthonywu.github.io/portfolio/#person",
         "name": "Eric Anthony",
-        "url": "https://ericanthonywu.github.io",
+        "url": "https://ericanthonywu.github.io/portfolio/",
         "email": "ericanthonywu89@gmail.com",
-        "jobTitle": "AI-Native Senior Software Engineer",
-        "description": "Jakarta-based AI-Native Senior Software Engineer with 7+ years specializing in backend development, autonomous AI workflows, and scalable distributed systems using Node.js, Python, Go & Java.",
+        "jobTitle": "Senior Backend & AI Systems Engineer",
+        "description": "Jakarta-based Senior Backend and AI Systems Engineer with over 7 years building distributed microservices, payment platforms, and automated AI workflows in Go, Node.js, Python, and Java.",
         "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Jakarta",
-            "addressCountry": "ID"
-        },
-        "homeLocation": {
-            "@type": "Place",
-            "name": "Jakarta, Indonesia"
+          "@type": "PostalAddress",
+          "addressLocality": "Jakarta",
+          "addressCountry": "ID"
         },
         "knowsAbout": [
-            "AI-Native Engineering", "Autonomous AI Agents", "LLM Orchestration",
-            "Python", "Node.js", "Go", "Java", "TypeScript",
-            "PostgreSQL", "Redis", "ElasticSearch", "Kafka", "RabbitMQ",
-            "AWS", "Google Cloud", "Kubernetes", "Docker", "CI/CD",
-            "Microservices", "Distributed Systems", "Event-Driven Architecture", "System Design"
+          "Distributed Systems",
+          "Microservices",
+          "Go",
+          "Node.js",
+          "TypeScript",
+          "Python",
+          "Java",
+          "AI Workflow Automation",
+          "PostgreSQL",
+          "Redis",
+          "Kafka",
+          "WebRTC"
         ],
         "sameAs": [
-            "https://www.linkedin.com/in/ericanthonywu/",
-            "https://github.com/ericanthonywu"
-        ],
-        "alumniOf": [
-            {
-                "@type": "CollegeOrUniversity",
-                "name": "Universitas Tarumanagara",
-                "url": "https://www.untar.ac.id"
-            },
-            {
-                "@type": "EducationalOrganization",
-                "name": "Purwadhika Startup & Coding School"
-            }
+          "https://ericanthonywu.github.io/",
+          "https://www.linkedin.com/in/ericanthonywu/",
+          "https://github.com/ericanthonywu"
         ],
         "worksFor": {
-            "@type": "Organization",
-            "name": "GoTo Financial (GoPay)",
-            "url": "https://www.gotocompany.com"
+          "@type": "Organization",
+          "name": "GoTo Financial (GoPay)",
+          "url": "https://www.gotocompany.com"
         },
-        "hasOccupation": {
-            "@type": "Occupation",
-            "name": "AI-Native Senior Software Engineer",
-            "occupationalCategory": "15-1252.00",
-            "skills": "AI-Native Engineering, Autonomous AI Agents, Node.js, Python, Go, Java, TypeScript, PostgreSQL, Redis, Microservices, System Design"
-        },
-        "nationality": {
-            "@type": "Country",
-            "name": "Indonesia"
-        }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Universitas Tarumanagara",
+            "url": "https://www.untar.ac.id"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "Purwadhika Startup & Coding School"
+          }
+        ]
+      },
+      {
         "@type": "WebSite",
-        "name": "Eric Anthony | AI-Native Senior Software Engineer",
+        "@id": "https://ericanthonywu.github.io/portfolio/#website",
+        "name": "Eric Anthony | Senior Backend & AI Systems Engineer",
         "url": "https://ericanthonywu.github.io/portfolio/",
-        "description": "Personal portfolio of Eric Anthony, an AI-Native Senior Software Engineer specializing in backend development and autonomous AI workflows.",
         "author": {
-            "@type": "Person",
-            "name": "Eric Anthony"
+          "@id": "https://ericanthonywu.github.io/portfolio/#person"
         }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://ericanthonywu.github.io"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "About",
-                "item": "https://ericanthonywu.github.io/#about"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Experience",
-                "item": "https://ericanthonywu.github.io/#experience"
-            },
-            {
-                "@type": "ListItem",
-                "position": 4,
-                "name": "Portfolio",
-                "item": "https://ericanthonywu.github.io/#portfolio"
-            },
-            {
-                "@type": "ListItem",
-                "position": 5,
-                "name": "Contact",
-                "item": "https://ericanthonywu.github.io/#contact"
-            }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Portfolio Home",
+            "item": "https://ericanthonywu.github.io/portfolio/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Architecture",
+            "item": "https://ericanthonywu.github.io/portfolio/#architecture"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Experience",
+            "item": "https://ericanthonywu.github.io/portfolio/#experience"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Projects",
+            "item": "https://ericanthonywu.github.io/portfolio/#projects"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Contact",
+            "item": "https://ericanthonywu.github.io/portfolio/#contact"
+          }
         ]
-    }
-    </script>
+      }
+    ]
+  }
+  </script>
 </body>
-
 </html>

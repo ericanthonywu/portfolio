@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0a0a0f;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#111118;stop-opacity:1" />
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#6c5ce7;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#a29bfe;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#74b9ff;stop-opacity:1" />
-    </linearGradient>
-  </defs>
-  <!-- Background -->
-  <rect width="1200" height="630" fill="url(#bgGrad)"/>
-  <!-- Accent orb -->
-  <circle cx="950" cy="200" r="200" fill="#6c5ce7" opacity="0.08"/>
-  <circle cx="250" cy="500" r="150" fill="#74b9ff" opacity="0.06"/>
-  <!-- Grid -->
-  <line x1="0" y1="0" x2="1200" y2="630" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
-  <line x1="1200" y1="0" x2="0" y2="630" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
-  <!-- Top accent line -->
-  <rect x="0" y="0" width="1200" height="4" fill="url(#accentGrad)"/>
-  <!-- Logo -->
-  <text x="80" y="120" font-family="monospace" font-size="28" font-weight="bold" fill="#6c5ce7">&lt;</text>
-  <text x="100" y="120" font-family="sans-serif" font-size="28" font-weight="800" fill="#f0f0f5">EA</text>
-  <text x="137" y="120" font-family="monospace" font-size="28" font-weight="bold" fill="#6c5ce7"> /&gt;</text>
-  <!-- Name -->
-  <text x="80" y="280" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#f0f0f5">Eric Anthony</text>
-  <!-- Title -->
-  <text x="80" y="350" font-family="Inter, sans-serif" font-size="36" font-weight="600" fill="#8888a0">Senior Software Engineer</text>
-  <!-- Description -->
-  <text x="80" y="420" font-family="Inter, sans-serif" font-size="22" fill="#5a5a72">Backend-focused · Node.js · Go · Java · Python</text>
-  <!-- Tags -->
-  <rect x="80" y="470" width="100" height="36" rx="18" fill="rgba(108,92,231,0.15)"/>
-  <text x="105" y="494" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#a29bfe">Fintech</text>
-  <rect x="196" y="470" width="120" height="36" rx="18" fill="rgba(108,92,231,0.15)"/>
-  <text x="216" y="494" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#a29bfe">Health-tech</text>
-  <rect x="332" y="470" width="130" height="36" rx="18" fill="rgba(108,92,231,0.15)"/>
-  <text x="352" y="494" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#a29bfe">E-commerce</text>
-  <rect x="478" y="470" width="150" height="36" rx="18" fill="rgba(108,92,231,0.15)"/>
-  <text x="498" y="494" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#a29bfe">Microservices</text>
-  <!-- Available badge -->
-  <rect x="80" y="540" width="280" height="40" rx="20" fill="rgba(0,184,148,0.1)" stroke="rgba(0,184,148,0.2)" stroke-width="1"/>
-  <circle cx="105" cy="560" r="5" fill="#00b894"/>
-  <text x="120" y="566" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#00b894">Based in Jakarta, Indonesia</text>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="34" y="32" width="1132" height="566" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="34" y="32" width="1132" height="10" rx="5" fill="#2563eb"/>
+  <rect x="72" y="67" width="44" height="44" rx="10" fill="#0f172a"/>
+  <rect x="72" y="105" width="44" height="6" rx="3" fill="#2563eb"/>
+  <text x="94" y="87" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="central">EA</text>
+  <text x="127" y="84" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" font-weight="800" fill="#0f172a">ERIC ANTHONY</text>
+  <text x="127" y="104" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Senior Product Engineer &amp; Technical Partner</text>
+  <rect x="744" y="74" width="384" height="30" rx="15" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <circle cx="760" cy="89" r="4" fill="#047857"/>
+  <text x="772" y="93" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="12.5" font-weight="700" fill="#047857">Available for Client Projects · Jakarta &amp; Global</text>
+  <line x1="72" y1="130" x2="1128" y2="130" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="72" y="210" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="42" font-weight="800" fill="#0f172a">Custom Web Apps, SaaS</text>
+  <text x="72" y="263" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="42" font-weight="800" fill="#2563eb">&amp; AI Workflow Automation</text>
+  <text x="72" y="312" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" fill="#334155">Direct senior execution without agency layers.</text>
+  <text x="72" y="339" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" fill="#334155">Fast payment checkouts, 24/7 AI assistants,</text>
+  <text x="72" y="366" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" fill="#334155">and 100% client source-code ownership.</text>
+  <g font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13" font-weight="700" fill="#0f172a">
+    <rect x="72" y="450" width="140" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="142" y="470" text-anchor="middle">Web &amp; SaaS MVPs</text>
+    <rect x="222" y="450" width="114" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="279" y="470" text-anchor="middle">Stripe &amp; QRIS</text>
+    <rect x="346" y="450" width="146" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="419" y="470" text-anchor="middle">24/7 AI Assistants</text>
+    <rect x="502" y="450" width="122" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="563" y="470" text-anchor="middle">System Rescue</text>
+  </g>
+  <rect x="740" y="156" width="388" height="336" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="758" y="180" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="12" font-weight="800" fill="#2563eb">CORE DELIVERABLES</text>
+  <rect x="754" y="196" width="360" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="768" y="210" width="206" height="22" rx="5" fill="#eff6ff"/>
+  <text x="776" y="225" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#2563eb">01 WEB &amp; SAAS PLATFORMS</text>
+  <text x="768" y="258" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Portals, dashboards &amp; recurring billing</text>
+  <rect x="754" y="293" width="360" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="768" y="307" width="186" height="22" rx="5" fill="#ecfdf5"/>
+  <text x="776" y="322" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#047857">02 PAYMENTS &amp; AI FLOWS</text>
+  <text x="768" y="355" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Stripe, Apple Pay, QRIS &amp; 24/7 lead bots</text>
+  <rect x="754" y="390" width="360" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="768" y="404" width="206" height="22" rx="5" fill="#eef2ff"/>
+  <text x="776" y="419" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#4338ca">03 RESCUE &amp; CLOUD SAVINGS</text>
+  <text x="768" y="452" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Codebase fixes &amp; lower monthly server bills</text>
+  <line x1="72" y1="518" x2="1128" y2="518" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="72" y="552" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" font-weight="800" fill="#2563eb">ericanthonywu.github.io</text>
+  <text x="1128" y="552" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="end">Track Record: GoPay · Halodoc · Noice · 1Engage · The Luxe Week</text>
 </svg>
