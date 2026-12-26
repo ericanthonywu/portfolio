@@ -1,7 +1,7 @@
 # Eric Anthony: Engineering Portfolio
 
 ## Project Overview
-This repository contains the static engineering portfolio for Eric Anthony at `https://ericanthonywu.github.io/portfolio/`. The site presents verified production impact, career experience, technical stack specifications, and shipped software projects. Read `DESIGN.md` before you edit UI styles or layout structure.
+This repository contains the static engineering portfolio for Eric Anthony at `https://ericanthonywu.github.io/portfolio/`. The site presents career experience, technical stack specifications, and shipped software projects. Read `DESIGN.md` before you edit UI styles or layout structure.
 
 ## Tech Stack
 - HTML5: Semantic document structure with Open Graph metadata and JSON-LD schema.

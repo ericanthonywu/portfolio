@@ -517,17 +517,18 @@ img, svg {
   color: var(--ink-secondary);
 }
 
-/* Composition 1: Asymmetric Hero + Production Ledger */
+/* Composition 1: Editorial Hero */
 .hero {
   padding: 72px 0 80px;
   border-bottom: 1px solid var(--border-subtle);
 }
 
 .hero__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.16fr) minmax(0, 0.84fr);
-  gap: 48px;
-  align-items: start;
+  display: block;
+}
+
+.hero__intro {
+  max-width: 780px;
 }
 
 .hero__title {
@@ -587,86 +588,6 @@ img, svg {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-}
-
-/* Identity motif: top royal cobalt bar on specification panels */
-.spec-ledger {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-strong);
-  border-top: 3px solid #2563eb;
-  border-radius: var(--radius-lg);
-  padding: 24px;
-  box-shadow: var(--shadow-elevated);
-}
-
-.spec-ledger__header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  padding-bottom: 14px;
-  margin-bottom: 16px;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.spec-ledger__title {
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.spec-ledger__code {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  color: var(--ink-muted);
-}
-
-.spec-ledger__list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.spec-ledger__item {
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.spec-ledger__item:last-child {
-  padding-bottom: 0;
-  border-bottom: none;
-}
-
-.spec-ledger__row {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 4px;
-}
-
-.spec-ledger__metric {
-  font-family: var(--font-mono);
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--ink-primary);
-}
-
-.spec-ledger__org {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--accent-on-tint);
-  background: var(--accent-tint);
-  padding: 2px 8px;
-  border-radius: var(--radius-sm);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.spec-ledger__detail {
-  font-size: 13.5px;
-  color: var(--ink-secondary);
-  line-height: 1.5;
 }
 
 /* Composition 2: Two-Column Sticky Career Ledger */
@@ -1225,7 +1146,6 @@ img, svg {
   color: var(--ink-primary);
 }
 
-.hero__grid > *,
 .career-layout > *,
 .project-grid > *,
 .contact-grid > * {
@@ -1346,25 +1266,6 @@ img, svg {
     display: inline-flex;
   }
 
-  .hero__grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 32px;
-  }
-
-  .spec-ledger__list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
-
-  .spec-ledger__item {
-    border-bottom: none;
-    padding: 12px;
-    background: var(--bg-page);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-md);
-  }
-
   .career-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
@@ -1463,15 +1364,6 @@ img, svg {
     padding: 0 10px;
     gap: 6px;
     font-size: 12.5px;
-  }
-
-  .spec-ledger {
-    padding: 18px;
-  }
-
-  .spec-ledger__list {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 10px;
   }
 
   .hero__actions {
