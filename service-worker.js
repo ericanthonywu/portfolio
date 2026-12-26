@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ea-portfolio-v17';
+const CACHE_NAME = 'ea-portfolio-v18';
 const STATIC_ASSETS = [
   './',
   './index.html',
