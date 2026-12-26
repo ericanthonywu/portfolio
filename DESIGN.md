@@ -50,7 +50,7 @@ Reading this as: senior backend and AI systems engineering portfolio for CTOs, h
 
 ## Written Reasons for Major Visual Decisions (R-31)
 - Color palette: Slate neutrals plus one royal cobalt accent unify the developer portfolio with the client consulting domain while keeping WCAG AA contrast above 6.3:1 for text and 4.2:1 for control borders in both themes.
-- Layout rhythm (RHYTHM 3): Six distinct compositions prevent template repetition (1: asymmetric hero + production metrics ledger, 2: two-column sticky career timeline ledger, 3: horizontal specification matrix for tech stack, 4: searchable and filterable 13-project index with empty state, 5: compact 3-column academic strip, 6: split direct contact channels + validated form).
+- Layout rhythm (RHYTHM 3): Six distinct compositions prevent template repetition (1: asymmetric hero + production metrics ledger, 2: two-column sticky career timeline ledger, 3: horizontal specification matrix for tech stack, 4: searchable and filterable 14-project index with empty state, 5: compact 3-column academic strip, 6: split direct contact channels + validated form).
 - Confidentiality by design: Internal employer and client architecture blueprints or service topology diagrams are omitted so proprietary system boundaries stay private while impact remains grounded in verified production metrics.
 - Motion (MOTION 1): Instant CSS transitions on interactive states (150ms to 220ms) keep the page responsive, eliminate scroll hijacking, and respect `prefers-reduced-motion`.
 - Radii scale (R-11): Structured radii (`6px` tags/inputs, `10px` buttons/monogram, `14px` specification panels) distinguish controls from containers without uniform pill shapes.
