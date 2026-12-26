@@ -1,7 +1,7 @@
 {
-  "name": "Eric Anthony | Senior Backend & AI Systems Engineer",
+  "name": "Eric Anthony | Senior Backend Engineer",
   "short_name": "Eric Anthony",
-  "description": "Senior Backend and AI Systems Engineer building distributed microservices, payment platforms, and automated AI workflows in Go, Node.js, Python, and Java.",
+  "description": "Senior Backend Engineer building distributed microservices, payment platforms, and automated AI workflows in Go, Node.js, Python, and Java.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -1,7 +1,7 @@
 # Design Direction: Eric Anthony Engineering Portfolio
 
 ## Design Read
-Reading this as: senior backend and AI systems engineering portfolio for CTOs, hiring managers, and technical recruiters, in an editorial specification-ledger language aligned with ericanthonywu.github.io, dial ENERGY 2 / RHYTHM 3 / MOTION 1.
+Reading this as: senior backend engineering portfolio for CTOs, hiring managers, and technical recruiters, in an editorial specification-ledger language aligned with ericanthonywu.github.io, dial ENERGY 2 / RHYTHM 3 / MOTION 1.
 
 ## Dials
 - Dial: ENERGY 2 / RHYTHM 3 / MOTION 1
