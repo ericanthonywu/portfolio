@@ -606,42 +606,6 @@ img, svg {
 .career-aside__bio {
   font-size: 15px;
   line-height: 1.65;
-  margin-bottom: 16px;
-}
-
-.career-aside__principles {
-  padding: 18px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-}
-
-.career-aside__principles h3 {
-  font-size: 14px;
-  margin-bottom: 10px;
-}
-
-.career-aside__principles li {
-  font-size: 13.5px;
-  color: var(--ink-secondary);
-  padding-left: 14px;
-  position: relative;
-  margin-bottom: 8px;
-}
-
-.career-aside__principles li:last-child {
-  margin-bottom: 0;
-}
-
-.career-aside__principles li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 8px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent-text);
 }
 
 .timeline {
